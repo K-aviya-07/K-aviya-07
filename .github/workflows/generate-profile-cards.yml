@@ -1,0 +1,38 @@
+name: Generate animated profile project cards
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_profile_cards.py"
+      - ".github/workflows/generate-profile-cards.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: python -m pip install --upgrade pillow
+      - name: Generate animated GIF cards
+        run: python scripts/generate_profile_cards.py
+      - name: Commit generated GIF cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-cards/*.gif
+          if git diff --cached --quiet; then
+            echo "No card changes."
+          else
+            git commit -m "Generate animated GIF project cards"
+            git push
+          fi

@@ -147,6 +147,13 @@ ${tiles}
   return { file: slug(r.name)+".svg", svg, url:r.url, name:r.name };
 }
 
+const descriptions = {
+  "Smart-Limit-Expense-Tracker": "Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.",
+  "Student-Database-Management-System": "Connect to an Oracle database to add student details, search records, update information, and delete entries.",
+  "StudyFlow-App": "Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.",
+  "Virtual-AI-Concert-Room": "Customize an avatar, create or join rooms, choose or upload music, enjoy shared playback, and interact with friends through chat and concert reactions."
+};
+
 const query = 'query($login:String!){user(login:$login){pinnedItems(first:6,types:[REPOSITORY]){nodes{... on Repository{name description url isPrivate stargazerCount primaryLanguage{name}}}}}}';
 const data = await graphql(query, {login:username});
 if (!data.user) throw new Error("GitHub user not found");
@@ -166,7 +173,7 @@ let md = await fs.readFile("README.md","utf8");
 const a=md.indexOf(start), b=md.indexOf(end);
 if(a<0||b<a) throw new Error("README markers missing");
 const block=[start,"",...cards.flatMap(c=>[
-  '### '+esc(c.name), "", '![ '+esc(c.name)+' animated five-step walkthrough](./assets/cards/'+c.file+')', ""
+  '### '+esc(c.name), "", '!['+esc(c.name)+'](./assets/cards/'+c.file+')', "", (descriptions[c.name] || "Explore this project and its main features.") , ""
 ]),cards.length?"":"_Pin public repositories to display them here._",end].join("\n");
 md=md.slice(0,a)+block+md.slice(b+end.length);
 await fs.writeFile("README.md",md);

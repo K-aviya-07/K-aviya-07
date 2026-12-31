@@ -6,12 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=850&lines=Building+ideas+into+experiences+%E2%9C%A8;Developer+in+progress+%F0%9F%92%BB;Creating+apps+with+code+and+creativity+%F0%9F%8E%A7;Always+learning.+Always+creating.+%E2%99%AA" alt="Animated developer tagline">
 </p>
 
-<p align="center">
-  <img src="./assets/music-profile-banner.svg" width="100%" alt="Blue neon music-themed developer profile banner">
-</p>
 
 <p align="center">
   <img src="./neofetch.svg" width="100%" alt="Neofetch-style profile with ASCII portrait, introduction and technology stack">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,20:082f70,45:1d4ed8,70:0891b2,100:312e81&height=90&section=header&text=%E2%99%AB%20SOUNDWAVES%20%7C%20CODE%20%7C%20CREATIVITY%20%E2%99%AB&fontSize=22&fontColor=BAE6FD&animation=twinkling" width="100%" alt="Blue animated music waveform divider">
 </p>
 
 <p align="center">
@@ -46,7 +47,7 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07152F,50:123B83,100:075985&height=3&section=footer" width="100%" alt="">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,25:0b2e75,50:1d4ed8,75:0891b2,100:312e81&height=72&section=footer&text=%E2%99%AA%20KEEP%20THE%20CREATIVITY%20PLAYING%20%E2%99%AA&fontSize=18&fontColor=DBEAFE&animation=twinkling" width="100%" alt="Blue animated music footer strip">
 </p>
 
 <p align="center">

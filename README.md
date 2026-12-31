@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:0b2e75,55:1d4ed8,80:0891b2,100:312e81&height=190&section=header&text=KAVIYA%20DHARSHINI&fontSize=42&fontColor=E0F2FE&fontAlignY=38&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20COMPOSE%20%E2%99%AA&descAlignY=60&descSize=16&animation=twinkling" width="100%" alt="Animated blue music-themed profile header">
+  <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/kaviya-name-banner.svg?v=20270101" width="100%" alt="Animated Kaviya Dharshini music-themed name banner">
 </p>
 
 <p align="center">

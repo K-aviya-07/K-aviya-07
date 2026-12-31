@@ -18,36 +18,14 @@
 
 <!-- PROJECTS_START -->
 
-<table>
-  <tr>
-    <td width="50%" valign="middle">
-      <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/docs/images/app-icon.svg" width="88" alt="Smart Limit app icon">
-      <h3>💚 Smart Limit Expense Tracker</h3>
-      <p>Track spending, manage budgets, and stay within your financial limits.</p>
-      <a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker">Explore project ↗</a>
-    </td>
-    <td width="50%" valign="middle">
-      <img src="https://raw.githubusercontent.com/K-aviya-07/Student-Database-Management-System/main/docs/images/app-icon.svg" width="88" alt="Student Database app icon">
-      <h3>💠 Student Database Management</h3>
-      <p>Organize student records and manage academic information in one place.</p>
-      <a href="https://github.com/K-aviya-07/Student-Database-Management-System">Explore project ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
-      <img src="https://raw.githubusercontent.com/K-aviya-07/StudyFlow-App/main/public/studyflow-brand.webp" width="112" alt="StudyFlow crowned book app icon">
-      <h3>👑 StudyFlow</h3>
-      <p>Plan study sessions, build timetables, track syllabus progress, and prepare for exams.</p>
-      <a href="https://github.com/K-aviya-07/StudyFlow-App">Explore project ↗</a>
-    </td>
-    <td width="50%" valign="middle">
-      <img src="https://raw.githubusercontent.com/K-aviya-07/Virtual-AI-Concert-Room/main/docs/images/app-icon.svg" width="88" alt="Virtual AI Concert Room app icon">
-      <h3>🎵 Virtual AI Concert Room</h3>
-      <p>Create virtual concerts, customize avatars, and enjoy synchronized music with friends.</p>
-      <a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room">Explore project ↗</a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker"><img src="assets/cards/smart-limit-expense-tracker.svg" alt="Smart-Limit-Expense-Tracker — original app icon and matching brand colours" width="100%"></a>
+
+<a href="https://github.com/K-aviya-07/Student-Database-Management-System"><img src="assets/cards/student-database-management-system.svg" alt="Student-Database-Management-System — original app icon and matching brand colours" width="100%"></a>
+
+<a href="https://github.com/K-aviya-07/StudyFlow-App"><img src="assets/cards/studyflow-app.svg" alt="StudyFlow-App — original app icon and matching brand colours" width="100%"></a>
+
+<a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="assets/cards/virtual-ai-concert-room.svg" alt="Virtual-AI-Concert-Room — original app icon and matching brand colours" width="100%"></a>
+
 
 <!-- PROJECTS_END -->
 

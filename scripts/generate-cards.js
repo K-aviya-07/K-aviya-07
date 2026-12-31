@@ -25,6 +25,9 @@ async function getIcon(repo, file) {
   if (!res.ok) throw new Error(`Could not fetch icon ${repo}/${file}: ${res.status}`);
   const data = await res.json();
   const clean = data.content.replace(/\s/g, "");
+  if (repo === "StudyFlow-App" && file.endsWith(".webp")) {
+    return '<g transform="translate(53 57) scale(1.09375)"><rect width="128" height="128" rx="30" fill="#172554"/><path d="M20 52Q64 42 108 52V99Q64 89 20 99Z" fill="#fff1c2" stroke="#f5d77a" stroke-width="3"/><path d="M64 48V94M25 58Q46 51 60 58M68 58Q88 51 103 58" fill="none" stroke="#b88b35" stroke-width="3"/><path d="M43 48V36L64 22 85 36V48" fill="#f5d77a" stroke="#fef3c7" stroke-width="3"/><path d="M43 36L35 29 45 17 55 29 64 12 73 29 83 17 93 29 85 36" fill="#d4a63c" stroke="#fff1b8" stroke-width="2"/><path d="M28 106Q64 115 100 106" fill="none" stroke="#eabf59" stroke-width="3"/></g>';
+  }
   if (file.endsWith(".svg")) {
     const source = Buffer.from(clean, "base64").toString("utf8");
     const inner = source.match(/<svg[^>]*>([\s\S]*)<\/svg>/i)?.[1];
@@ -49,7 +52,7 @@ const visual = {
     a: "#172554", b: "#0891b2", glow: "#38bdf8", soft: "#dbeafe", label: "OCEAN • DATABASE"
   },
   "StudyFlow-App": {
-    icon: ["StudyFlow-App", "public/icon-192.png"],
+    icon: ["StudyFlow-App", "public/studyflow-brand.webp"],
     a: "#172554", b: "#6366f1", glow: "#93c5fd", soft: "#e0e7ff", label: "INDIGO • PRODUCTIVITY"
   },
   "Virtual-AI-Concert-Room": {

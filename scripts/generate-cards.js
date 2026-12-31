@@ -24,8 +24,14 @@ async function getIcon(repo, file) {
   const res = await fetch(`https://api.github.com/repos/${username}/${repo}/contents/${file}`, { headers });
   if (!res.ok) throw new Error(`Could not fetch icon ${repo}/${file}: ${res.status}`);
   const data = await res.json();
-  const mime = file.endsWith(".png") ? "image/png" : "image/svg+xml";
-  return `data:${mime};base64,${data.content.replace(/\\s/g, "")}`;
+  const clean = data.content.replace(/\s/g, "");
+  if (file.endsWith(".svg")) {
+    const source = Buffer.from(clean, "base64").toString("utf8");
+    const inner = source.match(/<svg[^>]*>([\s\S]*)<\/svg>/i)?.[1];
+    if (!inner) throw new Error("Invalid SVG icon: " + repo + "/" + file);
+    return '<g transform="translate(53 57) scale(1.09375)">' + inner + "</g>";
+  }
+  return '<image x="53" y="57" width="140" height="140" href="data:image/png;base64,' + clean + '" preserveAspectRatio="xMidYMid meet"/>';
 }
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({
@@ -78,7 +84,7 @@ function card(r, icon) {
 <path d="M760 235 C850 185 930 290 1040 220 S1160 205 1220 160" fill="none" stroke="${theme.glow}" stroke-opacity=".25" stroke-width="3"/>
 <g opacity=".22" fill="${theme.glow}"><rect x="850" y="42" width="7" height="30" rx="4"/><rect x="866" y="30" width="7" height="54" rx="4"/><rect x="882" y="48" width="7" height="24" rx="4"/><rect x="898" y="20" width="7" height="66" rx="4"/><rect x="914" y="39" width="7" height="39" rx="4"/></g>
 <rect x="34" y="38" width="178" height="178" rx="34" fill="#06132b" fill-opacity=".64" stroke="${theme.glow}" stroke-opacity=".7" stroke-width="2"/>
-<image x="53" y="57" width="140" height="140" xlink:href="${icon}" preserveAspectRatio="xMidYMid meet"/>
+${icon}
 <text x="246" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="${theme.glow}">${theme.label}</text>
 <text x="246" y="105" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#ffffff">${title.slice(0,42)}</text>
 <text x="246" y="145" font-family="Arial,sans-serif" font-size="20" fill="#dbeafe">${desc.slice(0,100)}${desc.length>100?"…":""}</text>

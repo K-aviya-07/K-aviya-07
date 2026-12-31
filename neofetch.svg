@@ -4,22 +4,132 @@
 <line x1="0" y1="44" x2="1080" y2="44" stroke="#30363d"/>
 <text x="24" y="27" font-size="13" fill="#6e7681">K-aviya-07 / <tspan fill="#f0f6fc" font-weight="bold">README</tspan>.md</text>
 <text x="24" y="76" font-size="14" fill="#6e7681"><tspan fill="#7ee787">K-aviya-07@github</tspan>:~$ <tspan fill="#f0f6fc">neofetch</tspan></text>
-<rect x="212.6" y="113.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="212.6" y="119.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="24.0" y="97.9" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="104.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="36.6" y="97.9" width="8.7" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="36.6" y="104.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="45.0" y="97.9" width="105.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="45.0" y="104.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="104.8" lengthAdjust="spacingAndGlyphs">#########################</text>
+<rect x="149.7" y="97.9" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="149.7" y="104.0" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="153.9" y="97.9" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="153.9" y="104.0" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="158.1" y="97.9" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="158.1" y="104.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="174.9" y="97.9" width="50.6" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="174.9" y="104.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="50.3" lengthAdjust="spacingAndGlyphs">============</text>
+<rect x="225.1" y="97.9" width="239.2" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="225.1" y="104.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="238.9" lengthAdjust="spacingAndGlyphs">=========================================================</text>
+<rect x="24.0" y="105.5" width="17.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="111.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="40.8" y="105.5" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="40.8" y="111.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="45.0" y="105.5" width="105.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="45.0" y="111.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="104.8" lengthAdjust="spacingAndGlyphs">#########################</text>
+<rect x="149.7" y="105.5" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="149.7" y="111.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="153.9" y="105.5" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="153.9" y="111.6" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="158.1" y="105.5" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="158.1" y="111.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="174.9" y="105.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="174.9" y="111.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="179.0" y="105.5" width="50.6" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="179.0" y="111.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="50.3" lengthAdjust="spacingAndGlyphs">============</text>
+<rect x="229.3" y="105.5" width="12.9" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="229.3" y="111.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="241.9" y="105.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="241.9" y="111.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="246.1" y="105.5" width="218.2" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="246.1" y="111.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="217.9" lengthAdjust="spacingAndGlyphs">====================================================</text>
+<rect x="24.0" y="113.1" width="126.0" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="119.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="125.7" lengthAdjust="spacingAndGlyphs">##############################</text>
+<rect x="149.7" y="113.1" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="149.7" y="119.2" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="153.9" y="113.1" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="153.9" y="119.2" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="158.1" y="113.1" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="158.1" y="119.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="174.9" y="113.1" width="25.4" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="174.9" y="119.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="25.1" lengthAdjust="spacingAndGlyphs">======</text>
+<rect x="200.0" y="113.1" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="200.0" y="119.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="212.6" y="113.1" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="212.6" y="119.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="216.8" y="113.1" width="21.3" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="216.8" y="119.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="237.7" y="113.1" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="237.7" y="119.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="250.3" y="113.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="250.3" y="119.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="254.5" y="113.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="254.5" y="119.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="258.7" y="113.1" width="205.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="258.7" y="119.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="205.3" lengthAdjust="spacingAndGlyphs">=================================================</text>
+<rect x="24.0" y="120.7" width="117.6" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="126.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="117.3" lengthAdjust="spacingAndGlyphs">############################</text>
+<rect x="141.3" y="120.7" width="8.7" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="141.3" y="126.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="149.7" y="120.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="149.7" y="126.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="153.9" y="120.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="153.9" y="126.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="158.1" y="120.7" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="158.1" y="126.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="174.9" y="120.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="174.9" y="126.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="179.0" y="120.7" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="179.0" y="126.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
 <rect x="191.6" y="120.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="191.6" y="126.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="195.8" y="120.7" width="50.6" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="195.8" y="126.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="50.3" lengthAdjust="spacingAndGlyphs">::::::::::::</text>
-<rect x="174.9" y="128.3" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="174.9" y="134.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="195.8" y="120.7" width="63.2" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="195.8" y="126.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="62.9" lengthAdjust="spacingAndGlyphs">:::::::::::::::</text>
+<rect x="258.7" y="120.7" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="258.7" y="126.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="271.2" y="120.7" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="271.2" y="126.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="279.6" y="120.7" width="184.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="279.6" y="126.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="184.4" lengthAdjust="spacingAndGlyphs">============================================</text>
+<rect x="24.0" y="128.3" width="100.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="134.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="100.6" lengthAdjust="spacingAndGlyphs">########################</text>
+<rect x="124.6" y="128.3" width="8.7" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="124.6" y="134.4" font-size="7.4" font-weight="bold" fill="#909397" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="133.0" y="128.3" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="133.0" y="134.4" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="137.1" y="128.3" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="137.1" y="134.4" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="141.3" y="128.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="141.3" y="134.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="145.5" y="128.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="145.5" y="134.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="149.7" y="128.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="149.7" y="134.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="153.9" y="128.3" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="153.9" y="134.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="183.2" y="128.3" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="183.2" y="134.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="191.6" y="128.3" width="79.9" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="191.6" y="134.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="79.6" lengthAdjust="spacingAndGlyphs">:::::::::::::::::::</text>
-<rect x="153.9" y="135.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="153.9" y="142.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="158.1" y="135.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="158.1" y="142.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="191.6" y="128.3" width="92.5" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="191.6" y="134.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="92.2" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::::</text>
+<rect x="283.8" y="128.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="283.8" y="134.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="288.0" y="128.3" width="176.3" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="288.0" y="134.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="176.0" lengthAdjust="spacingAndGlyphs">==========================================</text>
+<rect x="24.0" y="135.9" width="92.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="142.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="92.2" lengthAdjust="spacingAndGlyphs">######################</text>
+<rect x="116.2" y="135.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="116.2" y="142.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="120.4" y="135.9" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="120.4" y="142.0" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="124.6" y="135.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="124.6" y="142.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="128.8" y="135.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="128.8" y="142.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="133.0" y="135.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="133.0" y="142.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="137.1" y="135.9" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="137.1" y="142.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="153.9" y="135.9" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="153.9" y="142.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="162.3" y="135.9" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="162.3" y="142.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="191.6" y="135.9" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -32,28 +142,68 @@
 <text x="216.8" y="142.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="221.0" y="135.9" width="38.0" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="221.0" y="142.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
-<rect x="258.7" y="135.9" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="258.7" y="142.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
-<rect x="145.5" y="143.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="145.5" y="149.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="258.7" y="135.9" width="33.8" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="258.7" y="142.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="33.5" lengthAdjust="spacingAndGlyphs">::::::::</text>
+<rect x="292.2" y="135.9" width="17.1" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="292.2" y="142.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="16.8" lengthAdjust="spacingAndGlyphs">====</text>
+<rect x="309.0" y="135.9" width="155.3" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="309.0" y="142.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="155.0" lengthAdjust="spacingAndGlyphs">=====================================</text>
+<rect x="24.0" y="143.5" width="88.3" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="149.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="88.0" lengthAdjust="spacingAndGlyphs">#####################</text>
+<rect x="112.0" y="143.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="112.0" y="149.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="116.2" y="143.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="116.2" y="149.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="120.4" y="143.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="120.4" y="149.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="124.6" y="143.5" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="124.6" y="149.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="141.3" y="143.5" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="141.3" y="149.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="153.9" y="143.5" width="92.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="153.9" y="149.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="92.2" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::::</text>
 <rect x="246.1" y="143.5" width="38.0" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="246.1" y="149.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
-<rect x="283.8" y="143.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="283.8" y="149.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="137.1" y="151.1" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="137.1" y="157.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="283.8" y="143.5" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="283.8" y="149.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="300.6" y="143.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="300.6" y="149.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="304.8" y="143.5" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="304.8" y="149.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="313.1" y="143.5" width="151.2" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="313.1" y="149.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="150.9" lengthAdjust="spacingAndGlyphs">====================================</text>
+<rect x="24.0" y="151.1" width="84.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="157.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="83.8" lengthAdjust="spacingAndGlyphs">####################</text>
+<rect x="107.8" y="151.1" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="107.8" y="157.2" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="112.0" y="151.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="157.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="116.2" y="151.1" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="157.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="133.0" y="151.1" width="17.1" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="133.0" y="157.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
 <rect x="149.7" y="151.1" width="54.8" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="149.7" y="157.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="54.5" lengthAdjust="spacingAndGlyphs">:::::::::::::</text>
 <rect x="204.2" y="151.1" width="33.8" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="204.2" y="157.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="33.5" lengthAdjust="spacingAndGlyphs">::::::::</text>
-<rect x="237.7" y="151.1" width="50.6" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="237.7" y="157.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="50.3" lengthAdjust="spacingAndGlyphs">::::::::::::</text>
-<rect x="288.0" y="151.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="288.0" y="157.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="292.2" y="151.1" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="292.2" y="157.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="237.7" y="151.1" width="71.5" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="237.7" y="157.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="71.2" lengthAdjust="spacingAndGlyphs">:::::::::::::::::</text>
+<rect x="309.0" y="151.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="309.0" y="157.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="313.1" y="151.1" width="151.2" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="313.1" y="157.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="150.9" lengthAdjust="spacingAndGlyphs">====================================</text>
+<rect x="24.0" y="158.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="164.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="158.7" width="71.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="28.2" y="164.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="71.2" lengthAdjust="spacingAndGlyphs">#################</text>
+<rect x="99.4" y="158.7" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="99.4" y="164.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="103.6" y="158.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="103.6" y="164.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="107.8" y="158.7" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="107.8" y="164.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="124.6" y="158.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="124.6" y="164.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="128.8" y="158.7" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="128.8" y="164.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
 <rect x="137.1" y="158.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -86,10 +236,34 @@
 <text x="254.5" y="164.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
 <rect x="271.2" y="158.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="271.2" y="164.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="275.4" y="158.7" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="275.4" y="164.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
-<rect x="120.4" y="166.3" width="17.1" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="120.4" y="172.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="275.4" y="158.7" width="38.0" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="275.4" y="164.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
+<rect x="313.1" y="158.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="313.1" y="164.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="317.3" y="158.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="317.3" y="164.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="321.5" y="158.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="321.5" y="164.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="325.7" y="158.7" width="138.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="325.7" y="164.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="138.3" lengthAdjust="spacingAndGlyphs">=================================</text>
+<rect x="24.0" y="166.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="172.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="166.3" width="54.8" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="28.2" y="172.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="54.5" lengthAdjust="spacingAndGlyphs">#############</text>
+<rect x="82.7" y="166.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="82.7" y="172.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="86.9" y="166.3" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="172.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="166.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="91.0" y="172.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="95.2" y="166.3" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="95.2" y="172.4" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="99.4" y="166.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="99.4" y="172.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="103.6" y="166.3" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="103.6" y="172.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="116.2" y="166.3" width="21.3" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="116.2" y="172.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="137.1" y="166.3" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="137.1" y="172.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="158.1" y="166.3" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -126,10 +300,20 @@
 <text x="267.0" y="172.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="275.4" y="166.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="275.4" y="172.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="279.6" y="166.3" width="33.8" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="279.6" y="172.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="33.5" lengthAdjust="spacingAndGlyphs">::::::::</text>
-<rect x="112.0" y="173.9" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="112.0" y="180.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="279.6" y="166.3" width="38.0" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="279.6" y="172.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
+<rect x="317.3" y="166.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="317.3" y="172.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="321.5" y="166.3" width="142.8" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="321.5" y="172.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="142.5" lengthAdjust="spacingAndGlyphs">==================================</text>
+<rect x="24.0" y="173.9" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="180.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="173.9" width="63.2" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="28.2" y="180.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="91.0" y="173.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="91.0" y="180.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="95.2" y="173.9" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="95.2" y="180.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="124.6" y="173.9" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="124.6" y="180.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="137.1" y="173.9" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -170,8 +354,22 @@
 <text x="267.0" y="180.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="271.2" y="173.9" width="50.6" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="271.2" y="180.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="50.3" lengthAdjust="spacingAndGlyphs">::::::::::::</text>
-<rect x="107.8" y="181.5" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="107.8" y="187.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="321.5" y="173.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="321.5" y="180.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="325.7" y="173.9" width="138.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="325.7" y="180.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="138.3" lengthAdjust="spacingAndGlyphs">=================================</text>
+<rect x="24.0" y="181.5" width="12.9" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="187.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="36.6" y="181.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="36.6" y="187.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="40.8" y="181.5" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="40.8" y="187.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="45.0" y="181.5" width="46.4" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="45.0" y="187.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="46.1" lengthAdjust="spacingAndGlyphs">###########</text>
+<rect x="91.0" y="181.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="91.0" y="187.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="95.2" y="181.5" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="95.2" y="187.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="116.2" y="181.5" width="25.4" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="116.2" y="187.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="141.3" y="181.5" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -210,8 +408,20 @@
 <text x="275.4" y="187.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="279.6" y="181.5" width="46.4" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="279.6" y="187.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
-<rect x="103.6" y="189.1" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="103.6" y="195.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="325.7" y="181.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="325.7" y="187.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="329.9" y="181.5" width="134.4" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="329.9" y="187.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="134.1" lengthAdjust="spacingAndGlyphs">================================</text>
+<rect x="24.0" y="189.1" width="29.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="195.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="29.3" lengthAdjust="spacingAndGlyphs">#######</text>
+<rect x="53.3" y="189.1" width="29.6" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="53.3" y="195.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="29.3" lengthAdjust="spacingAndGlyphs">#######</text>
+<rect x="82.7" y="189.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="82.7" y="195.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="86.9" y="189.1" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="86.9" y="195.2" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="91.0" y="189.1" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="91.0" y="195.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="116.2" y="189.1" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="116.2" y="195.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="124.6" y="189.1" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -252,8 +462,24 @@
 <text x="283.8" y="195.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="288.0" y="189.1" width="42.2" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="288.0" y="195.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="41.9" lengthAdjust="spacingAndGlyphs">::::::::::</text>
-<rect x="103.6" y="196.7" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="103.6" y="202.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="329.9" y="189.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="329.9" y="195.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="334.1" y="189.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="334.1" y="195.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="338.3" y="189.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="338.3" y="195.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="342.5" y="189.1" width="121.8" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="342.5" y="195.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="121.5" lengthAdjust="spacingAndGlyphs">=============================</text>
+<rect x="24.0" y="196.7" width="12.9" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="202.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="36.6" y="196.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="36.6" y="202.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="40.8" y="196.7" width="17.1" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="40.8" y="202.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="57.5" y="196.7" width="29.6" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="57.5" y="202.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="29.3" lengthAdjust="spacingAndGlyphs">#######</text>
+<rect x="86.9" y="196.7" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="86.9" y="202.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="112.0" y="196.7" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="112.0" y="202.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="124.6" y="196.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -296,8 +522,20 @@
 <text x="292.2" y="202.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
 <rect x="329.9" y="196.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="329.9" y="202.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="99.4" y="204.3" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="99.4" y="210.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="334.1" y="196.7" width="130.2" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="334.1" y="202.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="129.9" lengthAdjust="spacingAndGlyphs">===============================</text>
+<rect x="24.0" y="204.3" width="29.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="210.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="29.3" lengthAdjust="spacingAndGlyphs">#######</text>
+<rect x="53.3" y="204.3" width="21.3" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="53.3" y="210.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="21.0" lengthAdjust="spacingAndGlyphs">#####</text>
+<rect x="74.3" y="204.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="74.3" y="210.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="78.5" y="204.3" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="78.5" y="210.4" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="82.7" y="204.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="82.7" y="210.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="86.9" y="204.3" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="86.9" y="210.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="112.0" y="204.3" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="112.0" y="210.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="124.6" y="204.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -340,8 +578,18 @@
 <text x="300.6" y="210.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="33.5" lengthAdjust="spacingAndGlyphs">::::::::</text>
 <rect x="334.1" y="204.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="334.1" y="210.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="99.4" y="211.9" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="99.4" y="218.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="338.3" y="204.3" width="126.0" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="338.3" y="210.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="125.7" lengthAdjust="spacingAndGlyphs">==============================</text>
+<rect x="24.0" y="211.9" width="33.8" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="218.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="33.5" lengthAdjust="spacingAndGlyphs">########</text>
+<rect x="57.5" y="211.9" width="17.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="57.5" y="218.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="74.3" y="211.9" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="74.3" y="218.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="78.5" y="211.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="78.5" y="218.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="82.7" y="211.9" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="82.7" y="218.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="107.8" y="211.9" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="107.8" y="218.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="120.4" y="211.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -390,10 +638,18 @@
 <text x="304.8" y="218.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="334.1" y="211.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="334.1" y="218.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="338.3" y="211.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="338.3" y="218.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="95.2" y="219.5" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="95.2" y="225.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="338.3" y="211.9" width="126.0" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="338.3" y="218.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="125.7" lengthAdjust="spacingAndGlyphs">==============================</text>
+<rect x="24.0" y="219.5" width="38.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="225.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="37.7" lengthAdjust="spacingAndGlyphs">#########</text>
+<rect x="61.7" y="219.5" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="61.7" y="225.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="70.1" y="219.5" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="70.1" y="225.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="74.3" y="219.5" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="74.3" y="225.6" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="78.5" y="219.5" width="38.0" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="78.5" y="225.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
 <rect x="116.2" y="219.5" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="116.2" y="225.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
 <rect x="124.6" y="219.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -444,8 +700,18 @@
 <text x="338.3" y="225.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="342.5" y="219.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="342.5" y="225.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="95.2" y="227.1" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="95.2" y="233.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="346.7" y="219.5" width="117.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="346.7" y="225.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="117.3" lengthAdjust="spacingAndGlyphs">============================</text>
+<rect x="24.0" y="227.1" width="38.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="233.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="37.7" lengthAdjust="spacingAndGlyphs">#########</text>
+<rect x="61.7" y="227.1" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="61.7" y="233.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="70.1" y="227.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="70.1" y="233.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="74.3" y="227.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="74.3" y="233.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="78.5" y="227.1" width="33.8" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="78.5" y="233.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="33.5" lengthAdjust="spacingAndGlyphs">::::::::</text>
 <rect x="112.0" y="227.1" width="21.3" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="112.0" y="233.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
 <rect x="133.0" y="227.1" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -502,10 +768,14 @@
 <text x="317.3" y="233.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="342.5" y="227.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="342.5" y="233.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="346.7" y="227.1" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="346.7" y="233.2" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="91.0" y="234.7" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="91.0" y="240.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="346.7" y="227.1" width="117.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="346.7" y="233.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="117.3" lengthAdjust="spacingAndGlyphs">============================</text>
+<rect x="24.0" y="234.7" width="46.4" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="240.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="46.1" lengthAdjust="spacingAndGlyphs">###########</text>
+<rect x="70.1" y="234.7" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="70.1" y="240.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="74.3" y="234.7" width="33.8" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="74.3" y="240.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="33.5" lengthAdjust="spacingAndGlyphs">::::::::</text>
 <rect x="107.8" y="234.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="107.8" y="240.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="112.0" y="234.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -566,12 +836,14 @@
 <text x="313.1" y="240.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="317.3" y="234.7" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="317.3" y="240.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
-<rect x="346.7" y="234.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
-<text x="346.7" y="240.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="350.9" y="234.7" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="350.9" y="240.8" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="82.7" y="242.3" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="82.7" y="248.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="346.7" y="234.7" width="117.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="346.7" y="240.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="117.3" lengthAdjust="spacingAndGlyphs">============================</text>
+<rect x="24.0" y="242.3" width="46.4" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="248.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="46.1" lengthAdjust="spacingAndGlyphs">###########</text>
+<rect x="70.1" y="242.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="70.1" y="248.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="74.3" y="242.3" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="74.3" y="248.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="103.6" y="242.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="103.6" y="248.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="107.8" y="242.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -638,8 +910,18 @@
 <text x="325.7" y="248.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="346.7" y="242.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="346.7" y="248.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="350.9" y="242.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="350.9" y="248.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="350.9" y="242.3" width="8.7" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="350.9" y="248.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="8.4" lengthAdjust="spacingAndGlyphs">++</text>
+<rect x="359.2" y="242.3" width="105.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="359.2" y="248.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="104.8" lengthAdjust="spacingAndGlyphs">=========================</text>
+<rect x="24.0" y="249.9" width="38.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="256.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="37.7" lengthAdjust="spacingAndGlyphs">#########</text>
+<rect x="61.7" y="249.9" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="61.7" y="256.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="65.9" y="249.9" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="65.9" y="256.0" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="70.1" y="249.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="70.1" y="256.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="74.3" y="249.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="74.3" y="256.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="78.5" y="249.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -714,8 +996,14 @@
 <text x="321.5" y="256.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="329.9" y="249.9" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="329.9" y="256.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
-<rect x="350.9" y="249.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="350.9" y="256.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="350.9" y="249.9" width="8.7" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="350.9" y="256.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="8.4" lengthAdjust="spacingAndGlyphs">++</text>
+<rect x="359.2" y="249.9" width="105.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="359.2" y="256.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="104.8" lengthAdjust="spacingAndGlyphs">=========================</text>
+<rect x="24.0" y="257.5" width="46.4" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="263.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="46.1" lengthAdjust="spacingAndGlyphs">###########</text>
+<rect x="70.1" y="257.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="70.1" y="263.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
 <rect x="74.3" y="257.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
 <text x="74.3" y="263.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="78.5" y="257.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -796,8 +1084,16 @@
 <text x="350.9" y="263.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="355.0" y="257.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="355.0" y="263.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="74.3" y="265.1" width="4.5" height="7.9" fill="#d5d6d8" opacity="0.5"/>
-<text x="74.3" y="271.2" font-size="7.4" font-weight="bold" fill="#d5d6d8" textLength="4.2" lengthAdjust="spacingAndGlyphs">@</text>
+<rect x="359.2" y="257.5" width="105.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="359.2" y="263.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="104.8" lengthAdjust="spacingAndGlyphs">=========================</text>
+<rect x="24.0" y="265.1" width="42.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="271.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="41.9" lengthAdjust="spacingAndGlyphs">##########</text>
+<rect x="65.9" y="265.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="65.9" y="271.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="70.1" y="265.1" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="70.1" y="271.2" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="74.3" y="265.1" width="4.5" height="7.9" fill="#c7c9cb" opacity="0.5"/>
+<text x="74.3" y="271.2" font-size="7.4" font-weight="bold" fill="#c7c9cb" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="78.5" y="265.1" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
 <text x="78.5" y="271.2" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="82.7" y="265.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -876,8 +1172,12 @@
 <text x="334.1" y="271.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="355.0" y="265.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="355.0" y="271.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="74.3" y="272.7" width="4.5" height="7.9" fill="#d5d6d8" opacity="0.5"/>
-<text x="74.3" y="278.8" font-size="7.4" font-weight="bold" fill="#d5d6d8" textLength="4.2" lengthAdjust="spacingAndGlyphs">@</text>
+<rect x="359.2" y="265.1" width="105.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="359.2" y="271.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="104.8" lengthAdjust="spacingAndGlyphs">=========================</text>
+<rect x="24.0" y="272.7" width="50.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="278.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="50.3" lengthAdjust="spacingAndGlyphs">############</text>
+<rect x="74.3" y="272.7" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="74.3" y="278.8" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="78.5" y="272.7" width="4.5" height="7.9" fill="#e3e4e5" opacity="0.5"/>
 <text x="78.5" y="278.8" font-size="7.4" font-weight="bold" fill="#e3e4e5" textLength="4.2" lengthAdjust="spacingAndGlyphs">@</text>
 <rect x="82.7" y="272.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -978,6 +1278,12 @@
 <text x="338.3" y="278.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
 <rect x="355.0" y="272.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="355.0" y="278.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="359.2" y="272.7" width="105.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="359.2" y="278.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="104.8" lengthAdjust="spacingAndGlyphs">=========================</text>
+<rect x="24.0" y="280.3" width="50.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="286.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="50.3" lengthAdjust="spacingAndGlyphs">############</text>
+<rect x="74.3" y="280.3" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="74.3" y="286.4" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="78.5" y="280.3" width="4.5" height="7.9" fill="#e3e4e5" opacity="0.5"/>
 <text x="78.5" y="286.4" font-size="7.4" font-weight="bold" fill="#e3e4e5" textLength="4.2" lengthAdjust="spacingAndGlyphs">@</text>
 <rect x="82.7" y="280.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -1072,10 +1378,12 @@
 <text x="342.5" y="286.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="355.0" y="280.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="355.0" y="286.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="359.2" y="280.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="359.2" y="286.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="78.5" y="287.9" width="4.5" height="7.9" fill="#d5d6d8" opacity="0.5"/>
-<text x="78.5" y="294.0" font-size="7.4" font-weight="bold" fill="#d5d6d8" textLength="4.2" lengthAdjust="spacingAndGlyphs">@</text>
+<rect x="359.2" y="280.3" width="105.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="359.2" y="286.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="104.8" lengthAdjust="spacingAndGlyphs">=========================</text>
+<rect x="24.0" y="287.9" width="54.8" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="294.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="54.5" lengthAdjust="spacingAndGlyphs">#############</text>
+<rect x="78.5" y="287.9" width="4.5" height="7.9" fill="#c7c9cb" opacity="0.5"/>
+<text x="78.5" y="294.0" font-size="7.4" font-weight="bold" fill="#c7c9cb" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="82.7" y="287.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="82.7" y="294.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="86.9" y="287.9" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -1156,6 +1464,16 @@
 <text x="342.5" y="294.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
 <rect x="359.2" y="287.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="359.2" y="294.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="363.4" y="287.9" width="100.9" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="363.4" y="294.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="100.6" lengthAdjust="spacingAndGlyphs">========================</text>
+<rect x="24.0" y="295.5" width="46.4" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="301.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="46.1" lengthAdjust="spacingAndGlyphs">###########</text>
+<rect x="70.1" y="295.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="70.1" y="301.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="74.3" y="295.5" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="74.3" y="301.6" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="78.5" y="295.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="78.5" y="301.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="82.7" y="295.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="82.7" y="301.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="86.9" y="295.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -1238,6 +1556,14 @@
 <text x="342.5" y="301.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="346.7" y="295.5" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="346.7" y="301.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="363.4" y="295.5" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="363.4" y="301.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="371.8" y="295.5" width="92.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="371.8" y="301.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="92.2" lengthAdjust="spacingAndGlyphs">======================</text>
+<rect x="24.0" y="303.1" width="54.8" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="309.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="54.5" lengthAdjust="spacingAndGlyphs">#############</text>
+<rect x="78.5" y="303.1" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="78.5" y="309.2" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="82.7" y="303.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="82.7" y="309.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="86.9" y="303.1" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -1316,8 +1642,20 @@
 <text x="350.9" y="309.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="363.4" y="303.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="363.4" y="309.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="82.7" y="310.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
-<text x="82.7" y="316.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="367.6" y="303.1" width="96.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="367.6" y="309.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="96.4" lengthAdjust="spacingAndGlyphs">=======================</text>
+<rect x="24.0" y="310.7" width="42.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="316.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="41.9" lengthAdjust="spacingAndGlyphs">##########</text>
+<rect x="65.9" y="310.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="65.9" y="316.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="70.1" y="310.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="70.1" y="316.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="74.3" y="310.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="74.3" y="316.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="78.5" y="310.7" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="78.5" y="316.8" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="82.7" y="310.7" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="82.7" y="316.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="86.9" y="310.7" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="86.9" y="316.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="116.2" y="310.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -1398,8 +1736,20 @@
 <text x="355.0" y="316.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="359.2" y="310.7" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="359.2" y="316.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="367.6" y="310.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
-<text x="367.6" y="316.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="367.6" y="310.7" width="8.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="367.6" y="316.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="376.0" y="310.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="376.0" y="316.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="380.2" y="310.7" width="84.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="380.2" y="316.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="83.8" lengthAdjust="spacingAndGlyphs">====================</text>
+<rect x="24.0" y="318.3" width="50.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="324.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="50.3" lengthAdjust="spacingAndGlyphs">############</text>
+<rect x="74.3" y="318.3" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="74.3" y="324.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="78.5" y="318.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="78.5" y="324.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="82.7" y="318.3" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="82.7" y="324.4" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="86.9" y="318.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="86.9" y="324.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="91.0" y="318.3" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -1474,8 +1824,18 @@
 <text x="350.9" y="324.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="363.4" y="318.3" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="363.4" y="324.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="371.8" y="318.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="371.8" y="324.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="371.8" y="318.3" width="8.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="371.8" y="324.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="380.2" y="318.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="380.2" y="324.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="384.4" y="318.3" width="79.9" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="384.4" y="324.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="79.6" lengthAdjust="spacingAndGlyphs">===================</text>
+<rect x="24.0" y="325.9" width="50.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="332.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="50.3" lengthAdjust="spacingAndGlyphs">############</text>
+<rect x="74.3" y="325.9" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="74.3" y="332.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="82.7" y="325.9" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="82.7" y="332.0" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="86.9" y="325.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="86.9" y="332.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="91.0" y="325.9" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -1562,6 +1922,14 @@
 <text x="371.8" y="332.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="376.0" y="325.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="376.0" y="332.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="380.2" y="325.9" width="84.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="380.2" y="332.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="83.8" lengthAdjust="spacingAndGlyphs">====================</text>
+<rect x="24.0" y="333.5" width="59.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="339.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="58.7" lengthAdjust="spacingAndGlyphs">##############</text>
+<rect x="82.7" y="333.5" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="82.7" y="339.6" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="86.9" y="333.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="86.9" y="339.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="91.0" y="333.5" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="91.0" y="339.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="116.2" y="333.5" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -1640,12 +2008,22 @@
 <text x="355.0" y="339.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="359.2" y="333.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="359.2" y="339.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="367.6" y="333.5" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="367.6" y="339.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="367.6" y="333.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="367.6" y="339.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="371.8" y="333.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="371.8" y="339.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="376.0" y="333.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="376.0" y="339.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="91.0" y="341.1" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
-<text x="91.0" y="347.2" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="380.2" y="333.5" width="84.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="380.2" y="339.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="83.8" lengthAdjust="spacingAndGlyphs">====================</text>
+<rect x="24.0" y="341.1" width="59.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="347.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="58.7" lengthAdjust="spacingAndGlyphs">##############</text>
+<rect x="82.7" y="341.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="82.7" y="347.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="86.9" y="341.1" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="86.9" y="347.2" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="91.0" y="341.1" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="91.0" y="347.2" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="95.2" y="341.1" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="95.2" y="347.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="116.2" y="341.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -1734,6 +2112,22 @@
 <text x="367.6" y="347.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="371.8" y="341.1" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="371.8" y="347.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="380.2" y="341.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="380.2" y="347.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="384.4" y="341.1" width="79.9" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="384.4" y="347.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="79.6" lengthAdjust="spacingAndGlyphs">===================</text>
+<rect x="24.0" y="348.7" width="50.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="354.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="50.3" lengthAdjust="spacingAndGlyphs">############</text>
+<rect x="74.3" y="348.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="74.3" y="354.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="78.5" y="348.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="78.5" y="354.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="82.7" y="348.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="82.7" y="354.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="86.9" y="348.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="86.9" y="354.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="348.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="91.0" y="354.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="95.2" y="348.7" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="95.2" y="354.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="124.6" y="348.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -1816,6 +2210,14 @@
 <text x="371.8" y="354.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="376.0" y="348.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="376.0" y="354.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="380.2" y="348.7" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="380.2" y="354.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="388.6" y="348.7" width="75.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="388.6" y="354.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="75.4" lengthAdjust="spacingAndGlyphs">==================</text>
+<rect x="24.0" y="356.3" width="67.3" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="362.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="67.0" lengthAdjust="spacingAndGlyphs">################</text>
+<rect x="91.0" y="356.3" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="91.0" y="362.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
 <rect x="95.2" y="356.3" width="25.4" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="95.2" y="362.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="120.4" y="356.3" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -1892,6 +2294,18 @@
 <text x="363.4" y="362.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="376.0" y="356.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="376.0" y="362.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="380.2" y="356.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="380.2" y="362.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="384.4" y="356.3" width="79.9" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="384.4" y="362.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="79.6" lengthAdjust="spacingAndGlyphs">===================</text>
+<rect x="24.0" y="363.9" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="370.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="363.9" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="370.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="363.9" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="91.0" y="370.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="95.2" y="363.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="95.2" y="370.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="99.4" y="363.9" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
 <text x="99.4" y="370.0" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="103.6" y="363.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
@@ -1960,10 +2374,18 @@
 <text x="363.4" y="370.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="367.6" y="363.9" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="367.6" y="370.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="376.0" y="363.9" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="376.0" y="370.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
-<rect x="99.4" y="371.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
-<text x="99.4" y="377.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="376.0" y="363.9" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="376.0" y="370.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="384.4" y="363.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="384.4" y="370.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="388.6" y="363.9" width="75.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="388.6" y="370.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="75.4" lengthAdjust="spacingAndGlyphs">==================</text>
+<rect x="24.0" y="371.5" width="67.3" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="377.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="67.0" lengthAdjust="spacingAndGlyphs">################</text>
+<rect x="91.0" y="371.5" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="91.0" y="377.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="99.4" y="371.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="99.4" y="377.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="103.6" y="371.5" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
 <text x="103.6" y="377.6" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="107.8" y="371.5" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
@@ -2050,8 +2472,18 @@
 <text x="363.4" y="377.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="376.0" y="371.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="376.0" y="377.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="380.2" y="371.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="380.2" y="377.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="380.2" y="371.5" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="380.2" y="377.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="392.8" y="371.5" width="71.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="392.8" y="377.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="71.2" lengthAdjust="spacingAndGlyphs">=================</text>
+<rect x="24.0" y="379.1" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="385.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="379.1" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="385.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="95.2" y="379.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="95.2" y="385.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="99.4" y="379.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="99.4" y="385.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
 <rect x="103.6" y="379.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="103.6" y="385.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="107.8" y="379.1" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
@@ -2130,8 +2562,20 @@
 <text x="350.9" y="385.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
 <rect x="359.2" y="379.1" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="359.2" y="385.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
-<rect x="380.2" y="379.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="380.2" y="385.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="380.2" y="379.1" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="380.2" y="385.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="388.6" y="379.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="388.6" y="385.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="392.8" y="379.1" width="71.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="392.8" y="385.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="71.2" lengthAdjust="spacingAndGlyphs">=================</text>
+<rect x="24.0" y="386.7" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="392.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="386.7" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="392.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="95.2" y="386.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="95.2" y="392.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="99.4" y="386.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="99.4" y="392.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
 <rect x="103.6" y="386.7" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="103.6" y="392.8" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="107.8" y="386.7" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
@@ -2222,6 +2666,20 @@
 <text x="359.2" y="392.8" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="363.4" y="386.7" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="363.4" y="392.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="384.4" y="386.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="384.4" y="392.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="392.8" y="386.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="392.8" y="392.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="397.0" y="386.7" width="67.3" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="397.0" y="392.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="67.0" lengthAdjust="spacingAndGlyphs">================</text>
+<rect x="24.0" y="394.3" width="67.3" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="400.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="67.0" lengthAdjust="spacingAndGlyphs">################</text>
+<rect x="91.0" y="394.3" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="91.0" y="400.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="99.4" y="394.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="99.4" y="400.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="394.3" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="103.6" y="400.4" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="107.8" y="394.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="107.8" y="400.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="112.0" y="394.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -2306,8 +2764,24 @@
 <text x="359.2" y="400.4" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="363.4" y="394.3" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
 <text x="363.4" y="400.4" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
-<rect x="367.6" y="394.3" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="367.6" y="400.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="367.6" y="394.3" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="367.6" y="400.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="388.6" y="394.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="388.6" y="400.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="392.8" y="394.3" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="392.8" y="400.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="405.3" y="394.3" width="59.0" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="405.3" y="400.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="58.7" lengthAdjust="spacingAndGlyphs">==============</text>
+<rect x="24.0" y="401.9" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="408.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="401.9" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="408.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="401.9" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="91.0" y="408.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="95.2" y="401.9" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="408.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="107.8" y="401.9" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="107.8" y="408.0" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="112.0" y="401.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="112.0" y="408.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="116.2" y="401.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -2384,12 +2858,28 @@
 <text x="367.6" y="408.0" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="371.8" y="401.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="371.8" y="408.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="376.0" y="401.9" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="376.0" y="408.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="112.0" y="409.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="112.0" y="415.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="116.2" y="409.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="116.2" y="415.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="376.0" y="401.9" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="376.0" y="408.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="388.6" y="401.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="388.6" y="408.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="392.8" y="401.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="392.8" y="408.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="397.0" y="401.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="397.0" y="408.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="401.1" y="401.9" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="401.1" y="408.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="413.7" y="401.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="413.7" y="408.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="417.9" y="401.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="417.9" y="408.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="422.1" y="401.9" width="42.2" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="422.1" y="408.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="41.9" lengthAdjust="spacingAndGlyphs">==========</text>
+<rect x="24.0" y="409.5" width="71.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="415.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="71.2" lengthAdjust="spacingAndGlyphs">#################</text>
+<rect x="95.2" y="409.5" width="17.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="415.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="112.0" y="409.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="415.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="120.4" y="409.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="120.4" y="415.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="124.6" y="409.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -2468,10 +2958,32 @@
 <text x="367.6" y="415.6" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="371.8" y="409.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="371.8" y="415.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="376.0" y="409.5" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="376.0" y="415.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="116.2" y="417.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="116.2" y="423.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="376.0" y="409.5" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="376.0" y="415.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="392.8" y="409.5" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="392.8" y="415.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="405.3" y="409.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="405.3" y="415.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="409.5" y="409.5" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="409.5" y="415.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="422.1" y="409.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="422.1" y="415.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="426.3" y="409.5" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="426.3" y="415.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="434.7" y="409.5" width="29.6" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="434.7" y="415.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="29.3" lengthAdjust="spacingAndGlyphs">=======</text>
+<rect x="24.0" y="417.1" width="71.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="423.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="71.2" lengthAdjust="spacingAndGlyphs">#################</text>
+<rect x="95.2" y="417.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="423.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="99.4" y="417.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="99.4" y="423.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="417.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="103.6" y="423.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="107.8" y="417.1" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="107.8" y="423.2" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="112.0" y="417.1" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="112.0" y="423.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
 <rect x="120.4" y="417.1" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="120.4" y="423.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="124.6" y="417.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -2534,8 +3046,36 @@
 <text x="359.2" y="423.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="363.4" y="417.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="363.4" y="423.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="367.6" y="417.1" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="367.6" y="423.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="367.6" y="417.1" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="367.6" y="423.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
+<rect x="392.8" y="417.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="392.8" y="423.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="397.0" y="417.1" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="397.0" y="423.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="409.5" y="417.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="409.5" y="423.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="413.7" y="417.1" width="21.3" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="413.7" y="423.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="434.7" y="417.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="434.7" y="423.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="438.9" y="417.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="438.9" y="423.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="443.0" y="417.1" width="21.3" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="443.0" y="423.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="24.0" y="424.7" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="430.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="424.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="430.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="424.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="91.0" y="430.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="95.2" y="424.7" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="430.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="107.8" y="424.7" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="107.8" y="430.8" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="112.0" y="424.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="112.0" y="430.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="116.2" y="424.7" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="116.2" y="430.8" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="120.4" y="424.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="120.4" y="430.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="124.6" y="424.7" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -2592,6 +3132,34 @@
 <text x="342.5" y="430.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="346.7" y="424.7" width="46.4" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="346.7" y="430.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
+<rect x="392.8" y="424.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="392.8" y="430.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="401.1" y="424.7" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="401.1" y="430.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="413.7" y="424.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="413.7" y="430.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="417.9" y="424.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="417.9" y="430.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="422.1" y="424.7" width="8.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="422.1" y="430.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="430.5" y="424.7" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="430.5" y="430.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="443.0" y="424.7" width="21.3" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="443.0" y="430.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="24.0" y="432.3" width="59.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="438.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="58.7" lengthAdjust="spacingAndGlyphs">##############</text>
+<rect x="82.7" y="432.3" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="82.7" y="438.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="95.2" y="432.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="95.2" y="438.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="99.4" y="432.3" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="99.4" y="438.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="432.3" width="8.7" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="103.6" y="438.4" font-size="7.4" font-weight="bold" fill="#909397" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="112.0" y="432.3" width="8.7" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="112.0" y="438.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="120.4" y="432.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="120.4" y="438.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="124.6" y="432.3" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="124.6" y="438.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="149.7" y="432.3" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
@@ -2644,10 +3212,28 @@
 <text x="338.3" y="438.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="346.7" y="432.3" width="46.4" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="346.7" y="438.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
-<rect x="392.8" y="432.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="392.8" y="438.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="128.8" y="439.9" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="128.8" y="446.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="392.8" y="432.3" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="392.8" y="438.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="401.1" y="432.3" width="21.3" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="401.1" y="438.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="422.1" y="432.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="422.1" y="438.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="426.3" y="432.3" width="17.1" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="426.3" y="438.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="16.8" lengthAdjust="spacingAndGlyphs">====</text>
+<rect x="443.0" y="432.3" width="21.3" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="443.0" y="438.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="24.0" y="439.9" width="67.3" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="446.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="67.0" lengthAdjust="spacingAndGlyphs">################</text>
+<rect x="91.0" y="439.9" width="17.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="91.0" y="446.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="107.8" y="439.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="107.8" y="446.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="112.0" y="439.9" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="112.0" y="446.0" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="116.2" y="439.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="116.2" y="446.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="120.4" y="439.9" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="120.4" y="446.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="145.5" y="439.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
 <text x="145.5" y="446.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="149.7" y="439.9" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
@@ -2696,10 +3282,22 @@
 <text x="346.7" y="446.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
 <rect x="392.8" y="439.9" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="392.8" y="446.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="133.0" y="447.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="133.0" y="453.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="137.1" y="447.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
-<text x="137.1" y="453.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="401.1" y="439.9" width="46.4" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="401.1" y="446.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="46.1" lengthAdjust="spacingAndGlyphs">===========</text>
+<rect x="447.2" y="439.9" width="17.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="447.2" y="446.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="16.8" lengthAdjust="spacingAndGlyphs">====</text>
+<rect x="24.0" y="447.5" width="71.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="453.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="71.2" lengthAdjust="spacingAndGlyphs">#################</text>
+<rect x="95.2" y="447.5" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="453.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="103.6" y="447.5" width="8.7" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="103.6" y="453.6" font-size="7.4" font-weight="bold" fill="#82868a" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="112.0" y="447.5" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="112.0" y="453.6" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="116.2" y="447.5" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="453.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="137.1" y="447.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="137.1" y="453.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="141.3" y="447.5" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
 <text x="141.3" y="453.6" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="145.5" y="447.5" width="4.5" height="7.9" fill="#f1f1f2" opacity="0.5"/>
@@ -2758,8 +3356,20 @@
 <text x="350.9" y="453.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
 <rect x="397.0" y="447.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="397.0" y="453.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="133.0" y="455.1" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="133.0" y="461.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="405.3" y="447.5" width="42.2" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="405.3" y="453.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="41.9" lengthAdjust="spacingAndGlyphs">==========</text>
+<rect x="447.2" y="447.5" width="17.1" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="447.2" y="453.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="16.8" lengthAdjust="spacingAndGlyphs">====</text>
+<rect x="24.0" y="455.1" width="75.7" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="461.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="75.4" lengthAdjust="spacingAndGlyphs">##################</text>
+<rect x="99.4" y="455.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="99.4" y="461.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="455.1" width="8.7" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="103.6" y="461.2" font-size="7.4" font-weight="bold" fill="#82868a" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="112.0" y="455.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="112.0" y="461.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="116.2" y="455.1" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="461.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="137.1" y="455.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="137.1" y="461.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="141.3" y="455.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -2830,10 +3440,20 @@
 <text x="350.9" y="461.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="50.3" lengthAdjust="spacingAndGlyphs">::::::::::::</text>
 <rect x="401.1" y="455.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="401.1" y="461.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="405.3" y="455.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="405.3" y="461.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="133.0" y="462.7" width="46.4" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="133.0" y="468.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
+<rect x="405.3" y="455.1" width="59.0" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="405.3" y="461.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="58.7" lengthAdjust="spacingAndGlyphs">==============</text>
+<rect x="24.0" y="462.7" width="71.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="468.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="71.2" lengthAdjust="spacingAndGlyphs">#################</text>
+<rect x="95.2" y="462.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="468.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="99.4" y="462.7" width="8.7" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="99.4" y="468.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="107.8" y="462.7" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="107.8" y="468.8" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="112.0" y="462.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="468.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="116.2" y="462.7" width="63.2" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="468.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="62.9" lengthAdjust="spacingAndGlyphs">:::::::::::::::</text>
 <rect x="179.0" y="462.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="179.0" y="468.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="183.2" y="462.7" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -2886,8 +3506,18 @@
 <text x="350.9" y="468.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="54.5" lengthAdjust="spacingAndGlyphs">:::::::::::::</text>
 <rect x="405.3" y="462.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="405.3" y="468.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
-<rect x="128.8" y="470.3" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="128.8" y="476.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="413.7" y="462.7" width="50.6" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="413.7" y="468.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="50.3" lengthAdjust="spacingAndGlyphs">============</text>
+<rect x="24.0" y="470.3" width="71.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="476.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="71.2" lengthAdjust="spacingAndGlyphs">#################</text>
+<rect x="95.2" y="470.3" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="476.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="107.8" y="470.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="107.8" y="476.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="112.0" y="470.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="112.0" y="476.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="116.2" y="470.3" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="476.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
 <rect x="141.3" y="470.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="141.3" y="476.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="145.5" y="470.3" width="42.2" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -2934,12 +3564,28 @@
 <text x="346.7" y="476.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="350.9" y="470.3" width="63.2" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="350.9" y="476.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="62.9" lengthAdjust="spacingAndGlyphs">:::::::::::::::</text>
-<rect x="413.7" y="470.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="413.7" y="476.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="417.9" y="470.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="417.9" y="476.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="128.8" y="477.9" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="128.8" y="484.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
+<rect x="413.7" y="470.3" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="413.7" y="476.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="422.1" y="470.3" width="12.9" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="422.1" y="476.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="434.7" y="470.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="434.7" y="476.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="438.9" y="470.3" width="25.4" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="438.9" y="476.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="25.1" lengthAdjust="spacingAndGlyphs">======</text>
+<rect x="24.0" y="477.9" width="67.3" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="484.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="67.0" lengthAdjust="spacingAndGlyphs">################</text>
+<rect x="91.0" y="477.9" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="91.0" y="484.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="99.4" y="477.9" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="99.4" y="484.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="477.9" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="103.6" y="484.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="107.8" y="477.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="107.8" y="484.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="112.0" y="477.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="484.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="116.2" y="477.9" width="29.6" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="484.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="29.3" lengthAdjust="spacingAndGlyphs">:::::::</text>
 <rect x="145.5" y="477.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="145.5" y="484.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="149.7" y="477.9" width="50.6" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3006,8 +3652,30 @@
 <text x="417.9" y="484.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="422.1" y="477.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="422.1" y="484.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="124.6" y="485.5" width="100.9" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="124.6" y="491.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="100.6" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::::::</text>
+<rect x="426.3" y="477.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="426.3" y="484.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="430.5" y="477.9" width="21.3" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="430.5" y="484.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="451.4" y="477.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="451.4" y="484.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="455.6" y="477.9" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="455.6" y="484.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="24.0" y="485.5" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="491.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="485.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="491.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="485.5" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="91.0" y="491.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="95.2" y="485.5" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="95.2" y="491.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="103.6" y="485.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="103.6" y="491.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="107.8" y="485.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="107.8" y="491.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="112.0" y="485.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="491.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="116.2" y="485.5" width="109.3" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="491.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="109.0" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::::::::</text>
 <rect x="225.1" y="485.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="225.1" y="491.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="229.3" y="485.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
@@ -3062,8 +3730,22 @@
 <text x="401.1" y="491.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="405.3" y="485.5" width="25.4" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="405.3" y="491.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="25.1" lengthAdjust="spacingAndGlyphs">::::::</text>
-<rect x="120.4" y="493.1" width="38.0" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="120.4" y="499.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
+<rect x="430.5" y="485.5" width="33.8" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="430.5" y="491.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="33.5" lengthAdjust="spacingAndGlyphs">========</text>
+<rect x="24.0" y="493.1" width="59.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="499.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="58.7" lengthAdjust="spacingAndGlyphs">##############</text>
+<rect x="82.7" y="493.1" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="82.7" y="499.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="95.2" y="493.1" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="95.2" y="499.2" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="99.4" y="493.1" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="99.4" y="499.2" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="103.6" y="493.1" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="103.6" y="499.2" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="107.8" y="493.1" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="107.8" y="499.2" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="112.0" y="493.1" width="46.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="112.0" y="499.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
 <rect x="158.1" y="493.1" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="158.1" y="499.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="166.5" y="493.1" width="33.8" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3138,8 +3820,26 @@
 <text x="430.5" y="499.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="434.7" y="493.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="434.7" y="499.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="120.4" y="500.7" width="42.2" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="120.4" y="506.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="41.9" lengthAdjust="spacingAndGlyphs">::::::::::</text>
+<rect x="438.9" y="493.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="438.9" y="499.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="443.0" y="493.1" width="21.3" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="443.0" y="499.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="21.0" lengthAdjust="spacingAndGlyphs">=====</text>
+<rect x="24.0" y="500.7" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="506.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="500.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="506.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="500.7" width="8.7" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="91.0" y="506.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="8.4" lengthAdjust="spacingAndGlyphs">**</text>
+<rect x="99.4" y="500.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="99.4" y="506.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="500.7" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="103.6" y="506.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="107.8" y="500.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="107.8" y="506.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="112.0" y="500.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="506.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="116.2" y="500.7" width="46.4" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="116.2" y="506.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="46.1" lengthAdjust="spacingAndGlyphs">:::::::::::</text>
 <rect x="162.3" y="500.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="162.3" y="506.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="170.7" y="500.7" width="25.4" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3220,6 +3920,22 @@
 <text x="443.0" y="506.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="447.2" y="500.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="447.2" y="506.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="451.4" y="500.7" width="12.9" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="451.4" y="506.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
+<rect x="24.0" y="508.3" width="59.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="514.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="58.7" lengthAdjust="spacingAndGlyphs">##############</text>
+<rect x="82.7" y="508.3" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="82.7" y="514.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="95.2" y="508.3" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="95.2" y="514.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="99.4" y="508.3" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="99.4" y="514.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="103.6" y="508.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="103.6" y="514.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="107.8" y="508.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="107.8" y="514.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="112.0" y="508.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="112.0" y="514.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="116.2" y="508.3" width="38.0" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="116.2" y="514.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="37.7" lengthAdjust="spacingAndGlyphs">:::::::::</text>
 <rect x="153.9" y="508.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -3294,10 +4010,24 @@
 <text x="438.9" y="514.4" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="443.0" y="508.3" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="443.0" y="514.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
-<rect x="455.6" y="508.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="455.6" y="514.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="459.8" y="508.3" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
-<text x="459.8" y="514.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="455.6" y="508.3" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="455.6" y="514.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
+<rect x="24.0" y="515.9" width="17.1" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="522.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="40.8" y="515.9" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="40.8" y="522.0" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="45.0" y="515.9" width="42.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="45.0" y="522.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="41.9" lengthAdjust="spacingAndGlyphs">##########</text>
+<rect x="86.9" y="515.9" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="522.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="99.4" y="515.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="99.4" y="522.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="103.6" y="515.9" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="103.6" y="522.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="107.8" y="515.9" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="107.8" y="522.0" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="112.0" y="515.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="112.0" y="522.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="116.2" y="515.9" width="42.2" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="116.2" y="522.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="41.9" lengthAdjust="spacingAndGlyphs">::::::::::</text>
 <rect x="158.1" y="515.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -3382,8 +4112,18 @@
 <text x="443.0" y="522.0" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="447.2" y="515.9" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="447.2" y="522.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
-<rect x="112.0" y="523.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="112.0" y="529.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="24.0" y="523.5" width="59.0" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="529.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="58.7" lengthAdjust="spacingAndGlyphs">##############</text>
+<rect x="82.7" y="523.5" width="17.1" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="82.7" y="529.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="16.8" lengthAdjust="spacingAndGlyphs">####</text>
+<rect x="99.4" y="523.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="99.4" y="529.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="103.6" y="523.5" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="103.6" y="529.6" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="107.8" y="523.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="107.8" y="529.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="112.0" y="523.5" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="112.0" y="529.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="116.2" y="523.5" width="54.8" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="116.2" y="529.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="54.5" lengthAdjust="spacingAndGlyphs">:::::::::::::</text>
 <rect x="170.7" y="523.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -3456,6 +4196,14 @@
 <text x="451.4" y="529.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="455.6" y="523.5" width="8.7" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="455.6" y="529.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="24.0" y="531.1" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="537.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="531.1" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="537.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="99.4" y="531.1" width="8.7" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="99.4" y="537.2" font-size="7.4" font-weight="bold" fill="#75797d" textLength="8.4" lengthAdjust="spacingAndGlyphs">++</text>
+<rect x="107.8" y="531.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="107.8" y="537.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="112.0" y="531.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="112.0" y="537.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="116.2" y="531.1" width="54.8" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3538,6 +4286,16 @@
 <text x="455.6" y="537.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="459.8" y="531.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="459.8" y="537.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="24.0" y="538.7" width="63.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="544.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="62.9" lengthAdjust="spacingAndGlyphs">###############</text>
+<rect x="86.9" y="538.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="86.9" y="544.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="91.0" y="538.7" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="91.0" y="544.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="95.2" y="538.7" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="95.2" y="544.8" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="99.4" y="538.7" width="8.7" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="99.4" y="544.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
 <rect x="107.8" y="538.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="107.8" y="544.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="112.0" y="538.7" width="59.0" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3626,6 +4384,16 @@
 <text x="438.9" y="544.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="443.0" y="538.7" width="21.3" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="443.0" y="544.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
+<rect x="24.0" y="546.3" width="50.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="552.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="50.3" lengthAdjust="spacingAndGlyphs">############</text>
+<rect x="74.3" y="546.3" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="74.3" y="552.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="86.9" y="546.3" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="86.9" y="552.4" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="91.0" y="546.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="91.0" y="552.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="95.2" y="546.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="95.2" y="552.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="99.4" y="546.3" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="99.4" y="552.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="103.6" y="546.3" width="67.3" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3714,6 +4482,18 @@
 <text x="443.0" y="552.4" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="447.2" y="546.3" width="17.1" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="447.2" y="552.4" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="16.8" lengthAdjust="spacingAndGlyphs">====</text>
+<rect x="24.0" y="553.9" width="42.2" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="560.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="41.9" lengthAdjust="spacingAndGlyphs">##########</text>
+<rect x="65.9" y="553.9" width="8.7" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="65.9" y="560.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="74.3" y="553.9" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="74.3" y="560.0" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="78.5" y="553.9" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="78.5" y="560.0" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="82.7" y="553.9" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="82.7" y="560.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="86.9" y="553.9" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="86.9" y="560.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="91.0" y="553.9" width="88.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="91.0" y="560.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="88.0" lengthAdjust="spacingAndGlyphs">:::::::::::::::::::::</text>
 <rect x="179.0" y="553.9" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -3802,6 +4582,22 @@
 <text x="447.2" y="560.0" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="451.4" y="553.9" width="12.9" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="451.4" y="560.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="24.0" y="561.5" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="24.0" y="567.6" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="28.2" y="561.5" width="25.4" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="28.2" y="567.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="25.1" lengthAdjust="spacingAndGlyphs">######</text>
+<rect x="53.3" y="561.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="53.3" y="567.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="57.5" y="561.5" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="57.5" y="567.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="61.7" y="561.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="61.7" y="567.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="65.9" y="561.5" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
+<text x="65.9" y="567.6" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="70.1" y="561.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="70.1" y="567.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="74.3" y="561.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="74.3" y="567.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="82.7" y="561.5" width="100.9" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="82.7" y="567.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="100.6" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::::::</text>
 <rect x="183.2" y="561.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -3872,8 +4668,22 @@
 <text x="455.6" y="567.6" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="459.8" y="561.5" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="459.8" y="567.6" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="74.3" y="569.1" width="75.7" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="74.3" y="575.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="75.4" lengthAdjust="spacingAndGlyphs">::::::::::::::::::</text>
+<rect x="24.0" y="569.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="575.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="569.1" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="28.2" y="575.2" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="32.4" y="569.1" width="12.9" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="32.4" y="575.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="45.0" y="569.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="45.0" y="575.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="49.1" y="569.1" width="8.7" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="49.1" y="575.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="57.5" y="569.1" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="57.5" y="575.2" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="61.7" y="569.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="61.7" y="575.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="65.9" y="569.1" width="84.1" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="65.9" y="575.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="83.8" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::</text>
 <rect x="149.7" y="569.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="149.7" y="575.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="153.9" y="569.1" width="42.2" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -3948,8 +4758,12 @@
 <text x="447.2" y="575.2" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="451.4" y="569.1" width="12.9" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="451.4" y="575.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="12.6" lengthAdjust="spacingAndGlyphs">===</text>
-<rect x="61.7" y="576.7" width="88.3" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="61.7" y="582.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="88.0" lengthAdjust="spacingAndGlyphs">:::::::::::::::::::::</text>
+<rect x="24.0" y="576.7" width="29.6" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="582.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="29.3" lengthAdjust="spacingAndGlyphs">#######</text>
+<rect x="53.3" y="576.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="53.3" y="582.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="57.5" y="576.7" width="92.5" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="57.5" y="582.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="92.2" lengthAdjust="spacingAndGlyphs">::::::::::::::::::::::</text>
 <rect x="149.7" y="576.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="149.7" y="582.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="153.9" y="576.7" width="33.8" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -4042,6 +4856,12 @@
 <text x="455.6" y="582.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="459.8" y="576.7" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="459.8" y="582.8" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="24.0" y="584.3" width="21.3" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="590.4" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="21.0" lengthAdjust="spacingAndGlyphs">#####</text>
+<rect x="45.0" y="584.3" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="45.0" y="590.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="49.1" y="584.3" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="49.1" y="590.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="53.3" y="584.3" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="53.3" y="590.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="57.5" y="584.3" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
@@ -4126,6 +4946,12 @@
 <text x="455.6" y="590.4" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="459.8" y="584.3" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
 <text x="459.8" y="590.4" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="24.0" y="591.9" width="12.9" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="598.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="36.6" y="591.9" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="36.6" y="598.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="40.8" y="591.9" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="40.8" y="598.0" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
 <rect x="45.0" y="591.9" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
 <text x="45.0" y="598.0" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="49.1" y="591.9" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -4202,6 +5028,12 @@
 <text x="438.9" y="598.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="443.0" y="591.9" width="21.3" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="443.0" y="598.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="21.0" lengthAdjust="spacingAndGlyphs">+++++</text>
+<rect x="24.0" y="599.5" width="12.9" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="605.6" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="36.6" y="599.5" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="36.6" y="605.6" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="40.8" y="599.5" width="4.5" height="7.9" fill="#c7c9cb" opacity="0.5"/>
+<text x="40.8" y="605.6" font-size="7.4" font-weight="bold" fill="#c7c9cb" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
 <rect x="45.0" y="599.5" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="45.0" y="605.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="49.1" y="599.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
@@ -4266,10 +5098,16 @@
 <text x="447.2" y="605.6" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="451.4" y="599.5" width="12.9" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="451.4" y="605.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="12.6" lengthAdjust="spacingAndGlyphs">+++</text>
-<rect x="45.0" y="607.1" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
-<text x="45.0" y="613.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="49.1" y="607.1" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="49.1" y="613.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
+<rect x="24.0" y="607.1" width="8.7" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="613.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="8.4" lengthAdjust="spacingAndGlyphs">##</text>
+<rect x="32.4" y="607.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="32.4" y="613.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="36.6" y="607.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="36.6" y="613.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="40.8" y="607.1" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="40.8" y="613.2" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="45.0" y="607.1" width="17.1" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="45.0" y="613.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
 <rect x="61.7" y="607.1" width="21.3" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="61.7" y="613.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="21.0" lengthAdjust="spacingAndGlyphs">:::::</text>
 <rect x="82.7" y="607.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -4338,14 +5176,20 @@
 <text x="451.4" y="613.2" font-size="7.4" font-weight="bold" fill="#676b70" textLength="8.4" lengthAdjust="spacingAndGlyphs">++</text>
 <rect x="459.8" y="607.1" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="459.8" y="613.2" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="40.8" y="614.7" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
-<text x="40.8" y="620.8" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="24.0" y="614.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="620.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="614.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="28.2" y="620.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="32.4" y="614.7" width="4.5" height="7.9" fill="#909397" opacity="0.5"/>
+<text x="32.4" y="620.8" font-size="7.4" font-weight="bold" fill="#909397" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="36.6" y="614.7" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="36.6" y="620.8" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="40.8" y="614.7" width="4.5" height="7.9" fill="#676b70" opacity="0.5"/>
+<text x="40.8" y="620.8" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="45.0" y="614.7" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="45.0" y="620.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
-<rect x="49.1" y="614.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="49.1" y="620.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="53.3" y="614.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="53.3" y="620.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
+<rect x="49.1" y="614.7" width="12.9" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="49.1" y="620.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="12.6" lengthAdjust="spacingAndGlyphs">:::</text>
 <rect x="61.7" y="614.7" width="17.1" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="61.7" y="620.8" font-size="7.4" font-weight="bold" fill="#30363d" textLength="16.8" lengthAdjust="spacingAndGlyphs">::::</text>
 <rect x="78.5" y="614.7" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -4402,6 +5246,10 @@
 <text x="443.0" y="620.8" font-size="7.4" font-weight="bold" fill="#676b70" textLength="16.8" lengthAdjust="spacingAndGlyphs">++++</text>
 <rect x="459.8" y="614.7" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="459.8" y="620.8" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="24.0" y="622.3" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="628.4" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
+<rect x="36.6" y="622.3" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="36.6" y="628.4" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
 <rect x="40.8" y="622.3" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="40.8" y="628.4" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="45.0" y="622.3" width="17.1" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -4466,6 +5314,8 @@
 <text x="451.4" y="628.4" font-size="7.4" font-weight="bold" fill="#676b70" textLength="8.4" lengthAdjust="spacingAndGlyphs">++</text>
 <rect x="459.8" y="622.3" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
 <text x="459.8" y="628.4" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="24.0" y="629.9" width="12.9" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="636.0" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="12.6" lengthAdjust="spacingAndGlyphs">###</text>
 <rect x="36.6" y="629.9" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="36.6" y="636.0" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="40.8" y="629.9" width="21.3" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -4514,6 +5364,12 @@
 <text x="434.7" y="636.0" font-size="7.4" font-weight="bold" fill="#595e63" textLength="8.4" lengthAdjust="spacingAndGlyphs">==</text>
 <rect x="443.0" y="629.9" width="21.3" height="7.9" fill="#676b70" opacity="0.5"/>
 <text x="443.0" y="636.0" font-size="7.4" font-weight="bold" fill="#676b70" textLength="21.0" lengthAdjust="spacingAndGlyphs">+++++</text>
+<rect x="24.0" y="637.5" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="643.6" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="637.5" width="4.5" height="7.9" fill="#babcbe" opacity="0.5"/>
+<text x="28.2" y="643.6" font-size="7.4" font-weight="bold" fill="#babcbe" textLength="4.2" lengthAdjust="spacingAndGlyphs">%</text>
+<rect x="32.4" y="637.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
+<text x="32.4" y="643.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="36.6" y="637.5" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
 <text x="36.6" y="643.6" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
 <rect x="40.8" y="637.5" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -4588,10 +5444,14 @@
 <text x="455.6" y="643.6" font-size="7.4" font-weight="bold" fill="#676b70" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
 <rect x="459.8" y="637.5" width="4.5" height="7.9" fill="#595e63" opacity="0.5"/>
 <text x="459.8" y="643.6" font-size="7.4" font-weight="bold" fill="#595e63" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="36.6" y="645.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
-<text x="36.6" y="651.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
-<rect x="40.8" y="645.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
-<text x="40.8" y="651.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="24.0" y="645.1" width="4.5" height="7.9" fill="#acaeb1" opacity="0.5"/>
+<text x="24.0" y="651.2" font-size="7.4" font-weight="bold" fill="#acaeb1" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="645.1" width="4.5" height="7.9" fill="#82868a" opacity="0.5"/>
+<text x="28.2" y="651.2" font-size="7.4" font-weight="bold" fill="#82868a" textLength="4.2" lengthAdjust="spacingAndGlyphs">*</text>
+<rect x="32.4" y="645.1" width="4.5" height="7.9" fill="#30363d" opacity="0.5"/>
+<text x="32.4" y="651.2" font-size="7.4" font-weight="bold" fill="#30363d" textLength="4.2" lengthAdjust="spacingAndGlyphs">:</text>
+<rect x="36.6" y="645.1" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
+<text x="36.6" y="651.2" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="45.0" y="645.1" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
 <text x="45.0" y="651.2" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="49.1" y="645.1" width="4.5" height="7.9" fill="#3d4349" opacity="0.5"/>
@@ -4660,6 +5520,10 @@
 <text x="451.4" y="651.2" font-size="7.4" font-weight="bold" fill="#676b70" textLength="8.4" lengthAdjust="spacingAndGlyphs">++</text>
 <rect x="459.8" y="645.1" width="4.5" height="7.9" fill="#75797d" opacity="0.5"/>
 <text x="459.8" y="651.2" font-size="7.4" font-weight="bold" fill="#75797d" textLength="4.2" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="24.0" y="652.7" width="4.5" height="7.9" fill="#9ea1a4" opacity="0.5"/>
+<text x="24.0" y="658.8" font-size="7.4" font-weight="bold" fill="#9ea1a4" textLength="4.2" lengthAdjust="spacingAndGlyphs">#</text>
+<rect x="28.2" y="652.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>
+<text x="28.2" y="658.8" font-size="7.4" font-weight="bold" fill="#4b5056" textLength="4.2" lengthAdjust="spacingAndGlyphs">=</text>
 <rect x="32.4" y="652.7" width="8.7" height="7.9" fill="#3d4349" opacity="0.5"/>
 <text x="32.4" y="658.8" font-size="7.4" font-weight="bold" fill="#3d4349" textLength="8.4" lengthAdjust="spacingAndGlyphs">::</text>
 <rect x="40.8" y="652.7" width="4.5" height="7.9" fill="#4b5056" opacity="0.5"/>

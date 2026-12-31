@@ -35,25 +35,25 @@
 
 ### 💸 Smart Limit Expense Tracker
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/refs/heads/main/assets/cards/smart-limit-expense-tracker.svg" alt="Smart Limit Expense Tracker workflow" width="100%"></p>
+![Smart Limit Expense Tracker workflow](./assets/cards/smart-limit-expense-tracker.svg)
 
 Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.
 
 ### 🎓 Student Database Management System
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/refs/heads/main/assets/cards/student-database-management-system.svg" alt="Student Database Management workflow" width="100%"></p>
+![Student Database Management workflow](./assets/cards/student-database-management-system.svg)
 
 Connect to an Oracle database to add student details, search records, update information, and delete entries.
 
 ### 📚 StudyFlow
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/refs/heads/main/assets/cards/studyflow-app.svg" alt="StudyFlow workflow" width="100%"></p>
+![StudyFlow workflow](./assets/cards/studyflow-app.svg)
 
 Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.
 
 ### 🎤 Virtual AI Concert Room
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/refs/heads/main/assets/cards/virtual-ai-concert-room.svg" alt="Virtual AI Concert Room workflow" width="100%"></p>
+![Virtual AI Concert Room workflow](./assets/cards/virtual-ai-concert-room.svg)
 
 Customize an avatar, create or join rooms, choose or upload music, enjoy shared playback, and interact with friends through chat and concert reactions.
 <!-- PROJECTS_END -->

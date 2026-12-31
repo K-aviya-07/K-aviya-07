@@ -1,27 +1,111 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+
 const username = process.env.GITHUB_USERNAME || "K-aviya-07";
 const token = process.env.GITHUB_TOKEN;
 if (!token) throw new Error("GITHUB_TOKEN is required");
-const headers = { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", "Content-Type": "application/json", "X-GitHub-Api-Version": "2022-11-28" };
+const headers = {
+  Authorization: "Bearer " + token,
+  Accept: "application/vnd.github+json",
+  "Content-Type": "application/json",
+  "X-GitHub-Api-Version": "2022-11-28"
+};
+
 async function graphql(query, variables = {}) {
- const res=await fetch("https://api.github.com/graphql",{method:"POST",headers,body:JSON.stringify({query,variables})});
- const json=await res.json(); if(!res.ok||json.errors?.length) throw new Error(JSON.stringify(json.errors||json)); return json.data;
+  const res = await fetch("https://api.github.com/graphql", {
+    method: "POST", headers, body: JSON.stringify({ query, variables })
+  });
+  const json = await res.json();
+  if (!res.ok || json.errors?.length) throw new Error(JSON.stringify(json.errors || json));
+  return json.data;
 }
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
-const slug=s=>s.toLowerCase().replace(/[^a-z0-9_-]+/g,"-");
-function card(r){
- const title=esc(r.name),desc=esc(r.description||"A project built with creativity and code."),lang=esc(r.primaryLanguage?.name||"Open source"),stars=r.stargazerCount.toLocaleString("en-US"),initial=esc(r.name.slice(0,1).toUpperCase());
- const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#243b53"/></linearGradient><linearGradient id="glow"><stop stop-color="#67e8c5"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs><rect width="1200" height="236" rx="24" fill="url(#bg)"/><circle cx="1080" cy="20" r="190" fill="#67e8c5" opacity=".08"/><circle cx="1100" cy="230" r="130" fill="#60a5fa" opacity=".09"/><rect x="38" y="42" width="148" height="148" rx="28" fill="#182b40" stroke="#67e8c5" stroke-opacity=".55" stroke-width="2"/><text x="112" y="137" text-anchor="middle" font-family="Arial,sans-serif" font-size="76" font-weight="700" fill="url(#glow)">'+initial+'</text><text x="224" y="82" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#f8fafc">'+title+'</text><text x="224" y="126" font-family="Arial,sans-serif" font-size="21" fill="#cbd5e1">'+desc.slice(0,105)+(desc.length>105?"…":"")+'</text><rect x="224" y="154" width="170" height="38" rx="19" fill="#67e8c5" fill-opacity=".14" stroke="#67e8c5" stroke-opacity=".5"/><text x="309" y="179" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#9ff5df">'+lang+'</text><text x="1138" y="178" text-anchor="end" font-family="Arial,sans-serif" font-size="18" fill="#cbd5e1">★ '+stars+' · VIEW PROJECT ↗</text></svg>';
- return {file:slug(r.name)+".svg",svg,url:r.url,name:r.name};
+
+async function getIcon(repo, file) {
+  const res = await fetch(`https://api.github.com/repos/${username}/${repo}/contents/${file}`, { headers });
+  if (!res.ok) throw new Error(`Could not fetch icon ${repo}/${file}: ${res.status}`);
+  const data = await res.json();
+  const mime = file.endsWith(".png") ? "image/png" : "image/svg+xml";
+  return `data:${mime};base64,${data.content.replace(/\\s/g, "")}`;
 }
-const query='query($login:String!){user(login:$login){pinnedItems(first:6,types:[REPOSITORY]){nodes{... on Repository{name description url isPrivate stargazerCount primaryLanguage{name}}}}}}';
-const data=await graphql(query,{login:username}); if(!data.user) throw new Error("GitHub user not found");
-const repos=data.user.pinnedItems.nodes.filter(r=>r&&!r.isPrivate),out=path.join("assets","cards"); await fs.mkdir(out,{recursive:true});
-const cards=repos.map(card); for(const c of cards) await fs.writeFile(path.join(out,c.file),c.svg);
-const start="<!-- PROJECTS_START -->",end="<!-- PROJECTS_END -->"; let md=await fs.readFile("README.md","utf8"); const a=md.indexOf(start),b=md.indexOf(end);
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({
+  "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&apos;"
+}[c]));
+const slug = s => s.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+
+const visual = {
+  "Smart-Limit-Expense-Tracker": {
+    icon: ["Smart-Limit-Expense-Tracker", "docs/images/app-icon.svg"],
+    a: "#064e3b", b: "#10b981", glow: "#6ee7b7", soft: "#d1fae5", label: "MINT • FINANCE"
+  },
+  "Student-Database-Management-System": {
+    icon: ["Student-Database-Management-System", "docs/images/app-icon.svg"],
+    a: "#172554", b: "#0891b2", glow: "#38bdf8", soft: "#dbeafe", label: "OCEAN • DATABASE"
+  },
+  "StudyFlow-App": {
+    icon: ["StudyFlow-App", "public/icon-192.png"],
+    a: "#172554", b: "#6366f1", glow: "#93c5fd", soft: "#e0e7ff", label: "INDIGO • PRODUCTIVITY"
+  },
+  "Virtual-AI-Concert-Room": {
+    icon: ["Virtual-AI-Concert-Room", "docs/images/app-icon.svg"],
+    a: "#312e81", b: "#0369a1", glow: "#67e8f9", soft: "#e0f2fe", label: "NEON • MUSIC & AI"
+  }
+};
+
+function card(r, icon) {
+  const theme = visual[r.name] || {
+    a:"#10234b", b:"#2563eb", glow:"#67e8f9", soft:"#dbeafe", label:"BLUE • OPEN SOURCE"
+  };
+  const title = esc(r.name);
+  const desc = esc(r.description || "A project built with creativity and code.");
+  const lang = esc(r.primaryLanguage?.name || "Open source");
+  const stars = r.stargazerCount.toLocaleString("en-US");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="270" viewBox="0 0 1200 270">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${theme.a}"/><stop offset="1" stop-color="${theme.b}"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="${theme.glow}"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="270" rx="28" fill="#07152f"/>
+<rect x="2" y="2" width="1196" height="266" rx="26" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
+<circle cx="1090" cy="10" r="180" fill="${theme.glow}" opacity=".16" filter="url(#blur)"/>
+<path d="M760 235 C850 185 930 290 1040 220 S1160 205 1220 160" fill="none" stroke="${theme.glow}" stroke-opacity=".25" stroke-width="3"/>
+<g opacity=".22" fill="${theme.glow}"><rect x="850" y="42" width="7" height="30" rx="4"/><rect x="866" y="30" width="7" height="54" rx="4"/><rect x="882" y="48" width="7" height="24" rx="4"/><rect x="898" y="20" width="7" height="66" rx="4"/><rect x="914" y="39" width="7" height="39" rx="4"/></g>
+<rect x="34" y="38" width="178" height="178" rx="34" fill="#06132b" fill-opacity=".64" stroke="${theme.glow}" stroke-opacity=".7" stroke-width="2"/>
+<image x="53" y="57" width="140" height="140" xlink:href="${icon}" preserveAspectRatio="xMidYMid meet"/>
+<text x="246" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="${theme.glow}">${theme.label}</text>
+<text x="246" y="105" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#ffffff">${title.slice(0,42)}</text>
+<text x="246" y="145" font-family="Arial,sans-serif" font-size="20" fill="#dbeafe">${desc.slice(0,100)}${desc.length>100?"…":""}</text>
+<rect x="246" y="174" width="170" height="40" rx="20" fill="${theme.soft}" fill-opacity=".17" stroke="${theme.glow}" stroke-opacity=".65"/>
+<text x="331" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">${lang}</text>
+<text x="1152" y="218" text-anchor="end" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1" fill="#e0f2fe">★ ${stars}  •  OPEN PROJECT ↗</text>
+</svg>`;
+  return { file: slug(r.name)+".svg", svg, url:r.url, name:r.name };
+}
+
+const query = 'query($login:String!){user(login:$login){pinnedItems(first:6,types:[REPOSITORY]){nodes{... on Repository{name description url isPrivate stargazerCount primaryLanguage{name}}}}}}';
+const data = await graphql(query, {login:username});
+if (!data.user) throw new Error("GitHub user not found");
+const repos = data.user.pinnedItems.nodes.filter(r => r && !r.isPrivate);
+const out = path.join("assets","cards");
+await fs.mkdir(out,{recursive:true});
+const cards = [];
+for (const r of repos) {
+  const config = visual[r.name];
+  const icon = config ? await getIcon(...config.icon) : "";
+  const c = card(r, icon);
+  cards.push(c);
+  await fs.writeFile(path.join(out,c.file),c.svg);
+}
+const start = "<!-- PROJECTS_START -->", end = "<!-- PROJECTS_END -->";
+let md = await fs.readFile("README.md","utf8");
+const a=md.indexOf(start), b=md.indexOf(end);
 if(a<0||b<a) throw new Error("README markers missing");
-const block=[start,"",...cards.flatMap(c=>['<a href="'+c.url+'"><img src="assets/cards/'+c.file+'" alt="'+esc(c.name)+' project card" width="100%"></a>',""]),cards.length?"":"_No public repositories are pinned yet._",end].join("\n");
-md=md.slice(0,a)+block+md.slice(b+end.length); await fs.writeFile("README.md",md);
-const keep=new Set(cards.map(c=>c.file)); for(const f of await fs.readdir(out)) if(f.endsWith(".svg")&&!keep.has(f)) await fs.rm(path.join(out,f));
-console.log("Updated "+cards.length+" public pinned repository card(s).");
+const block=[start,"",...cards.flatMap(c=>[
+  '<a href="'+c.url+'"><img src="assets/cards/'+c.file+'" alt="'+esc(c.name)+' — original app icon and matching brand colours" width="100%"></a>',""
+]),cards.length?"":"_Pin public repositories to display them here._",end].join("\n");
+md=md.slice(0,a)+block+md.slice(b+end.length);
+await fs.writeFile("README.md",md);
+const keep=new Set(cards.map(c=>c.file));
+for(const f of await fs.readdir(out)) if(f.endsWith(".svg")&&!keep.has(f)) await fs.rm(path.join(out,f));
+console.log("Updated "+cards.length+" public pinned project cards with each app's original icon and matching colours.");

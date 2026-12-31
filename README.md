@@ -24,7 +24,7 @@
 
 <a href="https://github.com/K-aviya-07/StudyFlow-App"><img src="assets/cards/studyflow-app.svg" alt="StudyFlow-App — original app icon and matching brand colours" width="100%"></a>
 
-<a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="assets/cards/virtual-ai-concert-room.svg" alt="Virtual-AI-Concert-Room — original app icon and matching brand colours" width="100%"></a>
+<a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/assets/cards/virtual-ai-concert-room.svg" alt="Virtual AI Concert Room — neon concert app card" width="100%"></a>
 
 
 <!-- PROJECTS_END -->

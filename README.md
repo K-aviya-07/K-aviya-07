@@ -36,7 +36,9 @@
 ### 💸 Smart Limit Expense Tracker
 
 <p align="center">
-  <img src="./assets/cards/smart-limit-expense-tracker.svg" alt="Smart Limit Expense Tracker workflow" width="100%">
+
+![Smart Limit Expense Tracker workflow](assets/cards/smart-limit-expense-tracker.svg)
+
 </p>
 
 Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.
@@ -44,7 +46,9 @@ Set a monthly spending limit and minimum balance, record categorized expenses, r
 ### 🎓 Student Database Management System
 
 <p align="center">
-  <img src="./assets/cards/student-database-management-system.svg" alt="Student Database Management workflow" width="100%">
+
+![Student Database Management workflow](assets/cards/student-database-management-system.svg)
+
 </p>
 
 Connect to an Oracle database to add student details, search records, update information, and delete entries.
@@ -52,7 +56,9 @@ Connect to an Oracle database to add student details, search records, update inf
 ### 📚 StudyFlow
 
 <p align="center">
-  <img src="./assets/cards/studyflow-app.svg" alt="StudyFlow workflow" width="100%">
+
+![StudyFlow workflow](assets/cards/studyflow-app.svg)
+
 </p>
 
 Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.

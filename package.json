@@ -1,0 +1,1 @@
+{"name":"github-pinned-project-cards","private":true,"type":"module","scripts":{"generate":"node scripts/generate-cards.js"},"engines":{"node":">=20"}}

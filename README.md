@@ -65,9 +65,7 @@ Organize your syllabus, build timetables, log completed learning, track pending 
 
 ### 🎤 Virtual AI Concert Room
 
-<p align="center">
-  <img src="./assets/cards/virtual-ai-concert-room.svg" alt="Virtual AI Concert Room workflow" width="100%">
-</p>
+![Virtual AI Concert Room workflow](assets/cards/virtual-ai-concert-room.svg)
 
 Customize an avatar, create or join rooms, choose or upload music, enjoy shared playback, and interact with friends through chat and concert reactions.
 <!-- PROJECTS_END -->

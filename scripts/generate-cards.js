@@ -25,6 +25,9 @@ async function getIcon(repo, file) {
   if (!res.ok) throw new Error(`Could not fetch icon ${repo}/${file}: ${res.status}`);
   const data = await res.json();
   const clean = data.content.replace(/\s/g, "");
+  if (repo === "Virtual-AI-Concert-Room") {
+    return '<g transform="translate(53 57) scale(1.09375)"><defs><linearGradient id="concertIcon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect width="128" height="128" rx="30" fill="url(#concertIcon)"/><path d="M20 87h88" stroke="#67e8f9" stroke-width="5" stroke-linecap="round"/><path d="M28 83V50l15-17 15 17v33M70 83V42l15-16 15 16v41" fill="#312e81" stroke="#e879f9" stroke-width="4" stroke-linejoin="round"/><path d="M16 23l8 8m80-8-8 8M64 12v13" stroke="#67e8f9" stroke-width="4" stroke-linecap="round"/><circle cx="43" cy="64" r="5" fill="#67e8f9"/><circle cx="85" cy="58" r="5" fill="#f0abfc"/><path d="M52 102q12-10 24 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>';
+  }
   if (repo === "StudyFlow-App" && file.endsWith(".webp")) {
     return '<g transform="translate(53 57) scale(1.09375)"><rect width="128" height="128" rx="30" fill="#172554"/><path d="M20 52Q64 42 108 52V99Q64 89 20 99Z" fill="#fff1c2" stroke="#f5d77a" stroke-width="3"/><path d="M64 48V94M25 58Q46 51 60 58M68 58Q88 51 103 58" fill="none" stroke="#b88b35" stroke-width="3"/><path d="M43 48V36L64 22 85 36V48" fill="#f5d77a" stroke="#fef3c7" stroke-width="3"/><path d="M43 36L35 29 45 17 55 29 64 12 73 29 83 17 93 29 85 36" fill="#d4a63c" stroke="#fff1b8" stroke-width="2"/><path d="M28 106Q64 115 100 106" fill="none" stroke="#eabf59" stroke-width="3"/></g>';
   }

@@ -35,19 +35,21 @@
 
 ### Smart-Limit-Expense-Tracker
 
-![Smart-Limit-Expense-Tracker animated five-step walkthrough](./assets/cards/smart-limit-expense-tracker.svg)
+![ Smart-Limit-Expense-Tracker animated five-step walkthrough](./assets/cards/smart-limit-expense-tracker.svg)
 
 ### Student-Database-Management-System
 
-![Student-Database-Management-System animated five-step walkthrough](./assets/cards/student-database-management-system.svg)
+![ Student-Database-Management-System animated five-step walkthrough](./assets/cards/student-database-management-system.svg)
 
 ### StudyFlow-App
 
-![StudyFlow-App animated five-step walkthrough](./assets/cards/studyflow-app.svg)
+![ StudyFlow-App animated five-step walkthrough](./assets/cards/studyflow-app.svg)
 
 ### Virtual-AI-Concert-Room
 
-![Virtual-AI-Concert-Room animated five-step walkthrough](./assets/cards/virtual-ai-concert-room.svg)
+![ Virtual-AI-Concert-Room animated five-step walkthrough](./assets/cards/virtual-ai-concert-room.svg)
+
+
 <!-- PROJECTS_END -->
 
 ---

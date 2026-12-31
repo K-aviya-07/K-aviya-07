@@ -91,7 +91,7 @@ function card(r, icon) {
 <g opacity=".22" fill="${theme.glow}"><rect x="850" y="42" width="7" height="30" rx="4"/><rect x="866" y="30" width="7" height="54" rx="4"/><rect x="882" y="48" width="7" height="24" rx="4"/><rect x="898" y="20" width="7" height="66" rx="4"/><rect x="914" y="39" width="7" height="39" rx="4"/></g>
 <rect x="34" y="38" width="178" height="178" rx="34" fill="#06132b" fill-opacity=".64" stroke="${theme.glow}" stroke-opacity=".7" stroke-width="2"/>
 ${icon}
-<text x="246" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="${theme.glow}">${theme.label}</text>
+<text x="246" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="${theme.glow}">${esc(theme.label)}</text>
 <text x="246" y="105" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#ffffff">${title.slice(0,42)}</text>
 <text x="246" y="145" font-family="Arial,sans-serif" font-size="20" fill="#dbeafe">${desc.slice(0,100)}${desc.length>100?"…":""}</text>
 <rect x="246" y="174" width="170" height="40" rx="20" fill="${theme.soft}" fill-opacity=".17" stroke="${theme.glow}" stroke-opacity=".65"/>

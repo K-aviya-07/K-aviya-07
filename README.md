@@ -35,25 +35,25 @@
 
 ### 💸 Smart Limit Expense Tracker
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/main/assets/cards/smart-limit-expense-tracker.svg" alt="Smart Limit Expense Tracker workflow" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker.svg" alt="Smart Limit Expense Tracker workflow" width="100%"></p>
 
 Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.
 
 ### 🎓 Student Database Management System
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/main/assets/cards/student-database-management-system.svg" alt="Student Database Management workflow" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-system.svg" alt="Student Database Management workflow" width="100%"></p>
 
 Connect to an Oracle database to add student details, search records, update information, and delete entries.
 
 ### 📚 StudyFlow
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/main/assets/cards/studyflow-app.svg" alt="StudyFlow workflow" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-app.svg" alt="StudyFlow workflow" width="100%"></p>
 
 Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.
 
 ### 🎤 Virtual AI Concert Room
 
-<p align="center"><img src="https://github.com/K-aviya-07/K-aviya-07/raw/main/assets/cards/virtual-ai-concert-room.svg" alt="Virtual AI Concert Room workflow" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room.svg" alt="Virtual AI Concert Room workflow" width="100%"></p>
 
 Customize an avatar, create or join rooms, choose or upload music, enjoy shared playback, and interact with friends through chat and concert reactions.
 <!-- PROJECTS_END -->

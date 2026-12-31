@@ -57,7 +57,13 @@ function card(r, icon) {
     a:"#10234b", b:"#2563eb", glow:"#67e8f9", soft:"#dbeafe", label:"BLUE • OPEN SOURCE"
   };
   const title = esc(r.name);
-  const desc = esc(r.description || "A project built with creativity and code.");
+  const descriptions = {
+    "Smart-Limit-Expense-Tracker": "Track spending, manage budgets, and stay within your financial limits.",
+    "Student-Database-Management-System": "Organize student records and manage academic information in one place.",
+    "StudyFlow-App": "Plan study sessions, build timetables, track syllabus progress, and prepare for exams.",
+    "Virtual-AI-Concert-Room": "Create virtual concerts, customize avatars, and enjoy synchronized music with friends."
+  };
+  const desc = esc(descriptions[r.name] || r.description || "Explore this project and its features.");
   const lang = esc(r.primaryLanguage?.name || "Open source");
   const stars = r.stargazerCount.toLocaleString("en-US");
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="270" viewBox="0 0 1200 270">

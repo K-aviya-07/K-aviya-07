@@ -33,29 +33,30 @@
 
 <!-- PROJECTS_START -->
 
-### 💸 Smart Limit Expense Tracker
+### Smart-Limit-Expense-Tracker
 
-![Smart Limit Expense Tracker](./assets/cards/smart-limit-expense-tracker.svg)
+![Smart-Limit-Expense-Tracker](./assets/cards/smart-limit-expense-tracker.svg)
 
-A personal finance tracker to set monthly limits, protect a minimum balance, record categorized expenses, review spending, find or remove entries by ID, and generate monthly reports with saved archives.
+Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.
 
-### 🎓 Student Database Management System
+### Student-Database-Management-System
 
-![Student Database Management System](./assets/cards/student-database-management-system.svg)
+![Student-Database-Management-System](./assets/cards/student-database-management-system.svg)
 
-A student-record management project for connecting to an Oracle database, adding student details, searching records, updating information, and deleting entries when needed.
+Connect to an Oracle database to add student details, search records, update information, and delete entries.
 
-### 📚 StudyFlow
+### StudyFlow-App
 
-![StudyFlow](./assets/cards/studyflow-app.svg)
+![StudyFlow-App](./assets/cards/studyflow-app.svg)
 
-A study-planning workspace to organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.
+Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.
 
-### 🎤 Virtual AI Concert Room
+### Virtual-AI-Concert-Room
 
-![Virtual AI Concert Room](./assets/cards/virtual-ai-concert-room.svg)
+![Virtual-AI-Concert-Room](./assets/cards/virtual-ai-concert-room.svg)
 
-A virtual music space where you can customize an avatar, create or join rooms, choose or upload music, enjoy shared playback, and interact with friends through chat and concert reactions.
+Customize an avatar, create or join rooms, choose or upload music, enjoy shared playback, and interact with friends through chat and concert reactions.
+
 
 <!-- PROJECTS_END -->
 

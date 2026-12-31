@@ -10,7 +10,25 @@
 <path d="M760 235 C850 185 930 290 1040 220 S1160 205 1220 160" fill="none" stroke="#67e8f9" stroke-opacity=".25" stroke-width="3"/>
 <g opacity=".22" fill="#67e8f9"><rect x="850" y="42" width="7" height="30" rx="4"/><rect x="866" y="30" width="7" height="54" rx="4"/><rect x="882" y="48" width="7" height="24" rx="4"/><rect x="898" y="20" width="7" height="66" rx="4"/><rect x="914" y="39" width="7" height="39" rx="4"/></g>
 <rect x="34" y="38" width="178" height="178" rx="34" fill="#06132b" fill-opacity=".64" stroke="#67e8f9" stroke-opacity=".7" stroke-width="2"/>
-<image x="53" y="57" width="140" height="140" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM1ODFjODciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTIwIDg3aDg4IiBzdHJva2U9IiM2N2U4ZjkiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI4IDgzVjUwbDE1LTE3IDE1IDE3djMzTTcwIDgzVjQybDE1LTE2IDE1IDE2djQxIiBmaWxsPSIjMzEyZTgxIiBzdHJva2U9IiNlODc5ZjkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNiAyM2w4IDhtODAtOC04IDhNNjQgMTJ2MTMiIHN0cm9rZT0iIzY3ZThmOSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0MyIgY3k9IjY0IiByPSI1IiBmaWxsPSIjNjdlOGY5Ii8+PGNpcmNsZSBjeD0iODUiIGN5PSI1OCIgcj0iNSIgZmlsbD0iI2YwYWJmYyIvPjxwYXRoIGQ9Ik01MiAxMDJxMTItMTAgMjQgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==" preserveAspectRatio="xMidYMid meet"/>
+<image x="53" y="57" width="140" height="140" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRo
+PSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PGRl
+ZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9w
+IHN0b3AtY29sb3I9IiM1ODFjODciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3At
+Y29sb3I9IiMwMzY5YTEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVj
+dCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSJ1cmwo
+I2cpIi8+PHBhdGggZD0iTTIwIDg3aDg4IiBzdHJva2U9IiM2N2U4ZjkiIHN0
+cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGgg
+ZD0iTTI4IDgzVjUwbDE1LTE3IDE1IDE3djMzTTcwIDgzVjQybDE1LTE2IDE1
+IDE2djQxIiBmaWxsPSIjMzEyZTgxIiBzdHJva2U9IiNlODc5ZjkiIHN0cm9r
+ZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9
+Ik0xNiAyM2w4IDhtODAtOC04IDhNNjQgMTJ2MTMiIHN0cm9rZT0iIzY3ZThm
+OSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48
+Y2lyY2xlIGN4PSI0MyIgY3k9IjY0IiByPSI1IiBmaWxsPSIjNjdlOGY5Ii8+
+PGNpcmNsZSBjeD0iODUiIGN5PSI1OCIgcj0iNSIgZmlsbD0iI2YwYWJmYyIv
+PjxwYXRoIGQ9Ik01MiAxMDJxMTItMTAgMjQgMCIgZmlsbD0ibm9uZSIgc3Ry
+b2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJy
+b3VuZCIvPjwvc3ZnPg==
+" preserveAspectRatio="xMidYMid meet"/>
 <text x="246" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#67e8f9">NEON • MUSIC & AI</text>
 <text x="246" y="105" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#ffffff">Virtual-AI-Concert-Room</text>
 <text x="246" y="145" font-family="Arial,sans-serif" font-size="20" fill="#dbeafe">Create virtual concerts, customize avatars, and enjoy synchronized music with friends.</text>

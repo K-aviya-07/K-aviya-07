@@ -33,14 +33,21 @@
 
 <!-- PROJECTS_START -->
 
-<a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/assets/cards/smart-limit-expense-tracker.svg" alt="Smart-Limit-Expense-Tracker — original app icon and matching brand colours" width="100%"></a>
+### 💸 Smart Limit Expense Tracker
 
-<a href="https://github.com/K-aviya-07/Student-Database-Management-System"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/assets/cards/student-database-management-system.svg" alt="Student-Database-Management-System — original app icon and matching brand colours" width="100%"></a>
+![Smart Limit Expense Tracker animated five-step walkthrough](./assets/cards/smart-limit-expense-tracker.svg)
 
-<a href="https://github.com/K-aviya-07/StudyFlow-App"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/assets/cards/studyflow-app.svg" alt="StudyFlow-App — original app icon and matching brand colours" width="100%"></a>
+### 🎓 Student Database Management System
 
-<a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/assets/cards/virtual-ai-concert-room.svg" alt="Virtual-AI-Concert-Room — original app icon and matching brand colours" width="100%"></a>
+![Student Database Management animated five-step walkthrough](./assets/cards/student-database-management-system.svg)
 
+### 📚 StudyFlow
+
+![StudyFlow animated five-step walkthrough](./assets/cards/studyflow-app.svg)
+
+### 🎤 Virtual AI Concert Room
+
+![Virtual AI Concert Room animated five-step walkthrough](./assets/cards/virtual-ai-concert-room.svg)
 
 <!-- PROJECTS_END -->
 

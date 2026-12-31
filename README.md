@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./neofetch.svg" width="100%" alt="Neofetch-style terminal card with my bio, stack and contact details">
+  <img src="./neofetch.svg" width="100%" alt="Neofetch-style terminal card with my photo, bio, stack and contact details">
 </p>

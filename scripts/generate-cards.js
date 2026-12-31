@@ -69,34 +69,80 @@ function card(r, icon) {
     a:"#10234b", b:"#2563eb", glow:"#67e8f9", soft:"#dbeafe", label:"BLUE • OPEN SOURCE"
   };
   const title = esc(r.name);
-  const descriptions = {
-    "Smart-Limit-Expense-Tracker": "Track spending, manage budgets, and stay within your financial limits.",
-    "Student-Database-Management-System": "Organize student records and manage academic information in one place.",
-    "StudyFlow-App": "Plan study sessions, build timetables, track syllabus progress, and prepare for exams.",
-    "Virtual-AI-Concert-Room": "Create virtual concerts, customize avatars, and enjoy synchronized music with friends."
-  };
-  const desc = esc(descriptions[r.name] || r.description || "Explore this project and its features.");
   const lang = esc(r.primaryLanguage?.name || "Open source");
   const stars = r.stargazerCount.toLocaleString("en-US");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="270" viewBox="0 0 1200 270">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${theme.a}"/><stop offset="1" stop-color="${theme.b}"/></linearGradient>
- <linearGradient id="edge"><stop stop-color="${theme.glow}"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
-</defs>
-<rect width="1200" height="270" rx="28" fill="#07152f"/>
-<rect x="2" y="2" width="1196" height="266" rx="26" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
-<circle cx="1090" cy="10" r="180" fill="${theme.glow}" opacity=".16" filter="url(#blur)"/>
-<path d="M760 235 C850 185 930 290 1040 220 S1160 205 1220 160" fill="none" stroke="${theme.glow}" stroke-opacity=".25" stroke-width="3"/>
-<g opacity=".22" fill="${theme.glow}"><rect x="850" y="42" width="7" height="30" rx="4"/><rect x="866" y="30" width="7" height="54" rx="4"/><rect x="882" y="48" width="7" height="24" rx="4"/><rect x="898" y="20" width="7" height="66" rx="4"/><rect x="914" y="39" width="7" height="39" rx="4"/></g>
-<rect x="34" y="38" width="178" height="178" rx="34" fill="#06132b" fill-opacity=".64" stroke="${theme.glow}" stroke-opacity=".7" stroke-width="2"/>
-${icon}
-<text x="246" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="${theme.glow}">${esc(theme.label)}</text>
-<text x="246" y="105" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#ffffff">${title.slice(0,42)}</text>
-<text x="246" y="145" font-family="Arial,sans-serif" font-size="20" fill="#dbeafe">${desc.slice(0,100)}${desc.length>100?"…":""}</text>
-<rect x="246" y="174" width="170" height="40" rx="20" fill="${theme.soft}" fill-opacity=".17" stroke="${theme.glow}" stroke-opacity=".65"/>
-<text x="331" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">${lang}</text>
-<text x="1152" y="218" text-anchor="end" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1" fill="#e0f2fe">★ ${stars}  •  OPEN PROJECT ↗</text>
+  const workflows = {
+    "Smart-Limit-Expense-Tracker": [
+      ["SET YOUR BUDGET","Choose a monthly spending limit and minimum balance."],
+      ["ADD AN EXPENSE","Enter a category, amount and short description."],
+      ["WATCH SPENDING","Review total spent, remaining budget and highest expense."],
+      ["FIND OR REMOVE","Search for a record or delete it using its expense ID."],
+      ["REPORT & ARCHIVE","Generate a monthly report and revisit saved archives."]
+    ],
+    "Student-Database-Management-System": [
+      ["CONNECT DATABASE","Launch the app and connect to your Oracle database."],
+      ["ENTER DETAILS","Fill in the student ID, name and department."],
+      ["ADD A RECORD","Choose Add to save the student in the database."],
+      ["SEARCH & UPDATE","Find a student by ID, edit details and choose Update."],
+      ["DELETE OR CLEAR","Remove a record by ID or clear the form."]
+    ],
+    "StudyFlow-App": [
+      ["ADD YOUR SYLLABUS","Create subjects and organize units and topics."],
+      ["PLAN YOUR STUDY","Build a timetable with focused study sessions."],
+      ["LOG LEARNING","Mark a topic complete and record notes and duration."],
+      ["TRACK PROGRESS","Check pending work and follow syllabus completion."],
+      ["PREPARE & REVIEW","Schedule exams and revisions, then explore Analytics."]
+    ],
+    "Virtual-AI-Concert-Room": [
+      ["CREATE YOUR AVATAR","Choose a stage name and customize your identity."],
+      ["OPEN A ROOM","Host a concert room or join friends with a room ID."],
+      ["CHOOSE THE MUSIC","Search for a track or upload your own media."],
+      ["SHARE THE SHOW","Enjoy the 3D stage with synchronized playback."],
+      ["JOIN THE CROWD","Chat, react, wave light sticks and vote on requests."]
+    ]
+  };
+  const steps = workflows[r.name] || [
+    ["DISCOVER","Explore the project and its purpose."],
+    ["GET STARTED","Open the repository and review setup instructions."],
+    ["CONFIGURE","Prepare the tools and settings it needs."],
+    ["USE FEATURES","Try the main capabilities of the project."],
+    ["EXPLORE MORE","Review the code and keep building."]
+  ];
+  const tiles = steps.map((step,i) => {
+    const x = 28 + i*230;
+    const lines = [];
+    let line = "";
+    for (const word of step[1].split(" ")) {
+      if ((line+" "+word).trim().length > 24) { lines.push(line); line = word; }
+      else line = (line+" "+word).trim();
+    }
+    if (line) lines.push(line);
+    return `<g>
+<rect x="${x}" y="130" width="214" height="222" rx="18" fill="#071a36" stroke="${theme.glow}" stroke-width="2" stroke-opacity=".4">
+<animate attributeName="stroke-opacity" values=".35;1;1;.35" keyTimes="0;.08;.24;1" dur="5s" begin="-${i}s" repeatCount="indefinite"/>
+<animate attributeName="stroke-width" values="2;4;4;2" keyTimes="0;.08;.24;1" dur="5s" begin="-${i}s" repeatCount="indefinite"/>
+</rect>
+<circle cx="${x+28}" cy="160" r="17" fill="${theme.glow}"/>
+<text x="${x+28}" y="166" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle" fill="#07152f">${i+1}</text>
+<text x="${x+14}" y="202" font-family="Arial" font-size="14" font-weight="700" fill="#fff">${esc(step[0])}</text>
+${lines.slice(0,4).map((line,j)=>`<text x="${x+14}" y="${230+j*20}" font-family="Arial" font-size="13" fill="#dbeafe">${esc(line)}</text>`).join("")}
+<rect x="${x+14}" y="326" width="186" height="6" rx="3" fill="#284668"/>
+<rect x="${x+14}" y="326" width="0" height="6" rx="3" fill="${theme.glow}">
+<animate attributeName="width" values="0;186;186;0" keyTimes="0;.08;.24;1" dur="5s" begin="-${i}s" repeatCount="indefinite"/>
+</rect></g>`;
+  }).join("");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<title>${title} animated five-step guide</title>
+<desc>Five workflow cards with a moving highlight that loops through each step.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="${theme.a}"/><stop offset="1" stop-color="${theme.b}"/></linearGradient></defs>
+<rect width="1200" height="390" rx="26" fill="#07152f"/>
+<rect x="2" y="2" width="1196" height="386" rx="24" fill="url(#bg)" stroke="${theme.glow}" stroke-width="2"/>
+<text x="32" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#fff">${title}</text>
+<text x="34" y="80" font-family="Arial" font-size="16" fill="${theme.glow}">${esc(theme.label)} • ${lang} • ★ ${stars}</text>
+<text x="1160" y="48" text-anchor="end" font-family="Arial" font-size="14" font-weight="700" fill="#dbeafe">ANIMATED 5-STEP TOUR</text>
+${tiles}
+<text x="32" y="375" font-family="Arial" font-size="12" font-weight="700" letter-spacing="1" fill="#dbeafe">FOLLOW THE GLOW • EACH STEP HIGHLIGHTS IN ORDER</text>
+<text x="1160" y="375" text-anchor="end" font-family="Arial" font-size="12" fill="${theme.glow}">LOOPING WALKTHROUGH ♫</text>
 </svg>`;
   return { file: slug(r.name)+".svg", svg, url:r.url, name:r.name };
 }
@@ -120,7 +166,7 @@ let md = await fs.readFile("README.md","utf8");
 const a=md.indexOf(start), b=md.indexOf(end);
 if(a<0||b<a) throw new Error("README markers missing");
 const block=[start,"",...cards.flatMap(c=>[
-  '<a href="'+c.url+'"><img src="https://raw.githubusercontent.com/'+username+'/'+username+'/main/assets/cards/'+c.file+'" alt="'+esc(c.name)+' — original app icon and matching brand colours" width="100%"></a>',""
+  '### '+esc(c.name), "", '![ '+esc(c.name)+' animated five-step walkthrough](./assets/cards/'+c.file+')', ""
 ]),cards.length?"":"_Pin public repositories to display them here._",end].join("\n");
 md=md.slice(0,a)+block+md.slice(b+end.length);
 await fs.writeFile("README.md",md);

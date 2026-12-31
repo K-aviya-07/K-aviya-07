@@ -120,7 +120,7 @@ let md = await fs.readFile("README.md","utf8");
 const a=md.indexOf(start), b=md.indexOf(end);
 if(a<0||b<a) throw new Error("README markers missing");
 const block=[start,"",...cards.flatMap(c=>[
-  '<a href="'+c.url+'"><img src="assets/cards/'+c.file+'" alt="'+esc(c.name)+' — original app icon and matching brand colours" width="100%"></a>',""
+  '<a href="'+c.url+'"><img src="https://raw.githubusercontent.com/'+username+'/'+username+'/main/assets/cards/'+c.file+'" alt="'+esc(c.name)+' — original app icon and matching brand colours" width="100%"></a>',""
 ]),cards.length?"":"_Pin public repositories to display them here._",end].join("\n");
 md=md.slice(0,a)+block+md.slice(b+end.length);
 await fs.writeFile("README.md",md);

@@ -27,20 +27,27 @@
   <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/project-playlist-title.svg?v=20270101-1" width="100%" alt="Animated colourful Project Playlist title banner">
 </p>
 
-<p align="center"><b>♫ &nbsp; PROJECT PLAYLIST — LOOPING SHOWCASE &nbsp; ♫</b></p>
+<p align="center"><b>♫ &nbsp; PROJECT PLAYLIST — AUTO-SCROLLING CARDS &nbsp; ♫</b></p>
 
-<marquee behavior="scroll" direction="left" scrollamount="5" loop="infinite">
-  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg?v=20270101-4" width="300" alt="Smart Limit Expense Tracker — jump to project section"></a>
+<marquee behavior="scroll" direction="left" scrollamount="4">
+  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg?v=20270101-5" width="280" alt="Smart Limit Expense Tracker — jump to project section"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg?v=20270101-4" width="300" alt="Student Database Management System — jump to project section"></a>
+  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg?v=20270101-5" width="280" alt="Student Database Management System — jump to project section"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg?v=20270101-4" width="300" alt="StudyFlow — jump to project section"></a>
+  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg?v=20270101-5" width="280" alt="StudyFlow — jump to project section"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg?v=20270101-4" width="300" alt="Virtual AI Concert Room — jump to project section"></a>
+  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg?v=20270101-5" width="280" alt="Virtual AI Concert Room — jump to project section"></a>
   &nbsp;&nbsp;&nbsp;
+  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg?v=20270101-5" width="280" alt="Smart Limit Expense Tracker — jump to project section"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg?v=20270101-5" width="280" alt="Student Database Management System — jump to project section"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg?v=20270101-5" width="280" alt="StudyFlow — jump to project section"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg?v=20270101-5" width="280" alt="Virtual AI Concert Room — jump to project section"></a>
 </marquee>
 
-<p align="center"><sub>Cards scroll continuously in a loop. Click any card to jump to its matching project heading below.</sub></p>
+<p align="center"><sub>One horizontal row, continuously moving. Click any card to jump to its matching project section below.</sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=700&color=93C5FD&center=true&vCenter=true&width=760&lines=Four+projects.+Four+ideas.+One+creative+journey.;Pick+a+project+and+explore+what+I%27m+building+%E2%86%93" alt="Animated projects introduction">

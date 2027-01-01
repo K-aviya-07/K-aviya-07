@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Continuously scrolling project playlist cards">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06132f"/><stop offset=".55" stop-color="#102d68"/><stop offset="1" stop-color="#082f49"/></linearGradient>
+    <linearGradient id="c1"><stop stop-color="#0e7490"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <linearGradient id="c2"><stop stop-color="#4338ca"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <linearGradient id="c3"><stop stop-color="#0369a1"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+    <linearGradient id="c4"><stop stop-color="#1e40af"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+    <clipPath id="window"><rect x="8" y="8" width="1184" height="234" rx="22"/></clipPath>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="250" rx="24" fill="url(#bg)"/>
+  <path d="M0 38 Q150 5 300 38 T600 38 T900 38 T1200 38 M0 212 Q150 180 300 212 T600 212 T900 212 T1200 212" fill="none" stroke="#38bdf8" stroke-opacity=".22" stroke-width="2"/>
+  <g clip-path="url(#window)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1240 0" dur="22s" repeatCount="indefinite"/>
+      <g transform="translate(28 30)">
+        <rect width="260" height="190" rx="18" fill="url(#c1)" stroke="#67e8f9" stroke-width="2"/>
+        <text x="20" y="38" fill="#cffafe" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2">01 / FINANCE</text>
+        <text x="20" y="88" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Smart Limit</text>
+        <text x="20" y="117" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Expense Tracker</text>
+        <text x="20" y="158" fill="#dbeafe" font-family="Arial" font-size="13">Track spending • Stay in control</text>
+        <circle cx="224" cy="30" r="7" fill="#a5f3fc" filter="url(#glow)"/>
+      </g>
+      <g transform="translate(316 30)">
+        <rect width="260" height="190" rx="18" fill="url(#c2)" stroke="#a5b4fc" stroke-width="2"/>
+        <text x="20" y="38" fill="#e0e7ff" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2">02 / DATABASE</text>
+        <text x="20" y="88" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Student Database</text>
+        <text x="20" y="117" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Management</text>
+        <text x="20" y="158" fill="#e0e7ff" font-family="Arial" font-size="13">Organize • Search • Update</text>
+        <circle cx="224" cy="30" r="7" fill="#c7d2fe" filter="url(#glow)"/>
+      </g>
+      <g transform="translate(604 30)">
+        <rect width="260" height="190" rx="18" fill="url(#c3)" stroke="#67e8f9" stroke-width="2"/>
+        <text x="20" y="38" fill="#cffafe" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2">03 / LEARNING</text>
+        <text x="20" y="88" fill="#fff" font-family="Arial" font-size="25" font-weight="700">StudyFlow</text>
+        <text x="20" y="117" fill="#fff" font-family="Arial" font-size="16">Plan • Learn • Revise</text>
+        <text x="20" y="158" fill="#dbeafe" font-family="Arial" font-size="13">Your study journey, organized</text>
+        <circle cx="224" cy="30" r="7" fill="#a5f3fc" filter="url(#glow)"/>
+      </g>
+      <g transform="translate(892 30)">
+        <rect width="260" height="190" rx="18" fill="url(#c4)" stroke="#c4b5fd" stroke-width="2"/>
+        <text x="20" y="38" fill="#ede9fe" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2">04 / MUSIC</text>
+        <text x="20" y="88" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Virtual AI</text>
+        <text x="20" y="117" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Concert Room</text>
+        <text x="20" y="158" fill="#ede9fe" font-family="Arial" font-size="13">Create • Play • Connect</text>
+        <circle cx="224" cy="30" r="7" fill="#ddd6fe" filter="url(#glow)"/>
+      </g>
+      <g transform="translate(1180 30)">
+        <rect width="260" height="190" rx="18" fill="url(#c1)" stroke="#67e8f9" stroke-width="2"/>
+        <text x="20" y="38" fill="#cffafe" font-family="Arial" font-size="13" font-weight="700" letter-spacing="2">01 / FINANCE</text>
+        <text x="20" y="88" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Smart Limit</text>
+        <text x="20" y="117" fill="#fff" font-family="Arial" font-size="23" font-weight="700">Expense Tracker</text>
+        <text x="20" y="158" fill="#dbeafe" font-family="Arial" font-size="13">Track spending • Stay in control</text>
+        <circle cx="224" cy="30" r="7" fill="#a5f3fc" filter="url(#glow)"/>
+      </g>
+    </g>
+  </g>
+  <text x="600" y="239" fill="#bae6fd" font-family="Arial" font-size="10" text-anchor="middle" letter-spacing="3">PROJECT PLAYLIST  •  AUTO SCROLLING</text>
+</svg>

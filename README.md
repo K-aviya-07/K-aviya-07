@@ -29,15 +29,16 @@
 
 <p align="center"><b>♫ &nbsp; PROJECT PLAYLIST &nbsp; ♫</b></p>
 
-<marquee behavior="scroll" direction="left" scrollamount="4">
-  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg?v=20270101-6" width="280" alt="Smart Limit Expense Tracker — jump to project section"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg?v=20270101-6" width="280" alt="Student Database Management System — jump to project section"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg?v=20270101-6" width="280" alt="StudyFlow — jump to project section"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg?v=20270101-6" width="280" alt="Virtual AI Concert Room — jump to project section"></a>
-</marquee>
+<p align="center"><a href="https://kaviya-project-playlist.vercel.app/"><b>▶ OPEN THE AUTO-SCROLLING PROJECT PLAYLIST</b></a></p>
+
+<table>
+  <tr>
+    <td align="center"><a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg?v=20270101-7" width="190" alt="Smart Limit Expense Tracker — jump to project section"></a></td>
+    <td align="center"><a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg?v=20270101-7" width="190" alt="Student Database Management System — jump to project section"></a></td>
+    <td align="center"><a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg?v=20270101-7" width="190" alt="StudyFlow — jump to project section"></a></td>
+    <td align="center"><a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg?v=20270101-7" width="190" alt="Virtual AI Concert Room — jump to project section"></a></td>
+  </tr>
+</table>
 
 <!-- PROJECTS_START -->
 

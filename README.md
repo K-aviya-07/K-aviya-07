@@ -48,29 +48,25 @@
 
 <!-- PROJECTS_START -->
 
-<a id="smart-limit-expense-tracker"></a>
-<p align="center"><a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker-heading.svg?v=20270101-2" width="100%" alt="Animated 💸 Smart Limit Expense Tracker heading"></a></p>
+<h2 align="center" id="smart-limit-expense-tracker"><a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker-heading.svg?v=20270101-2" width="100%" alt="Animated 💸 Smart Limit Expense Tracker heading"></a></h2>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker.gif?v=20270101-outline3" alt="Smart Limit Expense Tracker workflow" width="100%"></p>
 
 Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.
 
-<a id="student-database-management-system"></a>
-<p align="center"><a href="https://github.com/K-aviya-07/Student-Database-Management-System"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-heading.svg?v=20270101-2" width="100%" alt="Animated 🎓 Student Database Management System heading"></a></p>
+<h2 align="center" id="student-database-management-system"><a href="https://github.com/K-aviya-07/Student-Database-Management-System"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-heading.svg?v=20270101-2" width="100%" alt="Animated 🎓 Student Database Management System heading"></a></h2>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-system.gif?v=20270101-outline3" alt="Student Database Management workflow" width="100%"></p>
 
 Connect to an Oracle database to add student details, search records, update information, and delete entries.
 
-<a id="studyflow"></a>
-<p align="center"><a href="https://github.com/K-aviya-07/StudyFlow-App"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-heading.svg?v=20270101-2" width="100%" alt="Animated 📚 StudyFlow heading"></a></p>
+<h2 align="center" id="studyflow"><a href="https://github.com/K-aviya-07/StudyFlow-App"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-heading.svg?v=20270101-2" width="100%" alt="Animated 📚 StudyFlow heading"></a></h2>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-app.gif?v=20270101-outline3" alt="StudyFlow workflow" width="100%"></p>
 
 Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.
 
-<a id="virtual-ai-concert-room"></a>
-<p align="center"><a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room-heading.svg?v=20270101-2" width="100%" alt="Animated 🎤 Virtual AI Concert Room heading"></a></p>
+<h2 align="center" id="virtual-ai-concert-room"><a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room-heading.svg?v=20270101-2" width="100%" alt="Animated 🎤 Virtual AI Concert Room heading"></a></h2>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room.gif?v=20270101-outline3" alt="Virtual AI Concert Room workflow" width="100%"></p>
 

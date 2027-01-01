@@ -27,6 +27,20 @@
   <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/project-playlist-title.svg?v=20270101-1" width="100%" alt="Animated colourful Project Playlist title banner">
 </p>
 
+<p align="center"><b>♫ &nbsp; PICK A PROJECT — TAP A CARD TO JUMP TO ITS SHOWCASE &nbsp; ♫</b></p>
+
+<marquee behavior="scroll" direction="left" scrollamount="5">
+  <a href="#smart-limit-expense-tracker"><img src="https://img.shields.io/badge/💸%20SMART%20LIMIT-2563EB?style=for-the-badge&labelColor=07152F" alt="Jump to Smart Limit Expense Tracker"></a>
+  &nbsp;&nbsp;
+  <a href="#student-database-management-system"><img src="https://img.shields.io/badge/🎓%20STUDENT%20DATABASE-0E7490?style=for-the-badge&labelColor=07152F" alt="Jump to Student Database Management System"></a>
+  &nbsp;&nbsp;
+  <a href="#studyflow"><img src="https://img.shields.io/badge/📚%20STUDYFLOW-7C3AED?style=for-the-badge&labelColor=07152F" alt="Jump to StudyFlow"></a>
+  &nbsp;&nbsp;
+  <a href="#virtual-ai-concert-room"><img src="https://img.shields.io/badge/🎤%20VIRTUAL%20AI%20CONCERT-DB2777?style=for-the-badge&labelColor=07152F" alt="Jump to Virtual AI Concert Room"></a>
+</marquee>
+
+<p align="center"><sub>Choose a moving card to jump to its matching project bar. Select that bar to open the repository.</sub></p>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=700&color=93C5FD&center=true&vCenter=true&width=760&lines=Four+projects.+Four+ideas.+One+creative+journey.;Pick+a+project+and+explore+what+I%27m+building+%E2%86%93" alt="Animated projects introduction">
 </p>
@@ -37,33 +51,29 @@
 
 <!-- PROJECTS_START -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker-heading.svg?v=20270101-2" width="100%" alt="Animated 💸 Smart Limit Expense Tracker heading">
-</p>
+<a id="smart-limit-expense-tracker"></a>
+<p align="center"><a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker-heading.svg?v=20270101-2" width="100%" alt="Animated 💸 Smart Limit Expense Tracker heading"></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker.gif?v=20270101-outline3" alt="Smart Limit Expense Tracker workflow" width="100%"></p>
 
 Set a monthly spending limit and minimum balance, record categorized expenses, review spending, search or delete by expense ID, and generate monthly reports with saved archives.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-heading.svg?v=20270101-2" width="100%" alt="Animated 🎓 Student Database Management System heading">
-</p>
+<a id="student-database-management-system"></a>
+<p align="center"><a href="https://github.com/K-aviya-07/Student-Database-Management-System"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-heading.svg?v=20270101-2" width="100%" alt="Animated 🎓 Student Database Management System heading"></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/student-database-management-system.gif?v=20270101-outline3" alt="Student Database Management workflow" width="100%"></p>
 
 Connect to an Oracle database to add student details, search records, update information, and delete entries.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-heading.svg?v=20270101-2" width="100%" alt="Animated 📚 StudyFlow heading">
-</p>
+<a id="studyflow"></a>
+<p align="center"><a href="https://github.com/K-aviya-07/StudyFlow-App"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-heading.svg?v=20270101-2" width="100%" alt="Animated 📚 StudyFlow heading"></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/studyflow-app.gif?v=20270101-outline3" alt="StudyFlow workflow" width="100%"></p>
 
 Organize your syllabus, build timetables, log completed learning, track pending topics, and manage exams, revisions, and progress analytics.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room-heading.svg?v=20270101-2" width="100%" alt="Animated 🎤 Virtual AI Concert Room heading">
-</p>
+<a id="virtual-ai-concert-room"></a>
+<p align="center"><a href="https://github.com/K-aviya-07/Virtual-AI-Concert-Room"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room-heading.svg?v=20270101-2" width="100%" alt="Animated 🎤 Virtual AI Concert Room heading"></a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/virtual-ai-concert-room.gif?v=20270101-outline3" alt="Virtual AI Concert Room workflow" width="100%"></p>
 

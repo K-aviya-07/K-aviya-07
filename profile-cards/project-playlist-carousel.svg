@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">Project Playlist — auto-scrolling project cards</title>
+<desc id="desc">Four blue neon project cards continuously travel from right to left in one shared horizontal track.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020617"/><stop offset=".5" stop-color="#082f70"/><stop offset="1" stop-color="#164e8a"/></linearGradient>
+  <linearGradient id="c1"><stop stop-color="#0e7490"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+  <linearGradient id="c2"><stop stop-color="#1e40af"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+  <linearGradient id="c3"><stop stop-color="#075985"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  <linearGradient id="c4"><stop stop-color="#312e81"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="viewport"><rect x="0" y="0" width="1200" height="250" rx="22"/></clipPath>
+  <g id="cards" font-family="Verdana,Arial,sans-serif">
+    <g transform="translate(18 24)"><rect width="270" height="190" rx="20" fill="url(#c1)" stroke="#67e8f9" stroke-width="2"/><text x="22" y="47" font-size="30">💸</text><text x="22" y="91" fill="#fff" font-size="20" font-weight="700">SMART LIMIT</text><text x="22" y="119" fill="#dbeafe" font-size="17">EXPENSE TRACKER</text><path d="M22 145H246" stroke="#a5f3fc" opacity=".6"/><text x="22" y="171" fill="#cffafe" font-size="12" letter-spacing="2">TRACK • PLAN • SAVE</text></g>
+    <g transform="translate(312 24)"><rect width="270" height="190" rx="20" fill="url(#c2)" stroke="#c4b5fd" stroke-width="2"/><text x="22" y="47" font-size="30">🎓</text><text x="22" y="91" fill="#fff" font-size="20" font-weight="700">STUDENT</text><text x="22" y="119" fill="#ede9fe" font-size="17">DATABASE SYSTEM</text><path d="M22 145H246" stroke="#ddd6fe" opacity=".6"/><text x="22" y="171" fill="#ede9fe" font-size="12" letter-spacing="2">STORE • SEARCH • MANAGE</text></g>
+    <g transform="translate(606 24)"><rect width="270" height="190" rx="20" fill="url(#c3)" stroke="#67e8f9" stroke-width="2"/><text x="22" y="47" font-size="30">📚</text><text x="22" y="91" fill="#fff" font-size="20" font-weight="700">STUDYFLOW</text><text x="22" y="119" fill="#cffafe" font-size="17">STUDY SMARTER</text><path d="M22 145H246" stroke="#a5f3fc" opacity=".6"/><text x="22" y="171" fill="#cffafe" font-size="12" letter-spacing="2">PLAN • LEARN • GROW</text></g>
+    <g transform="translate(900 24)"><rect width="270" height="190" rx="20" fill="url(#c4)" stroke="#93c5fd" stroke-width="2"/><text x="22" y="47" font-size="30">🎤</text><text x="22" y="91" fill="#fff" font-size="20" font-weight="700">VIRTUAL AI</text><text x="22" y="119" fill="#dbeafe" font-size="17">CONCERT ROOM</text><path d="M22 145H246" stroke="#bfdbfe" opacity=".6"/><text x="22" y="171" fill="#dbeafe" font-size="12" letter-spacing="2">CONNECT • PLAY • VIBE</text></g>
+  </g>
+</defs>
+<rect width="1200" height="250" rx="22" fill="url(#bg)"/>
+<g clip-path="url(#viewport)">
+  <path d="M0 12H1200M0 238H1200" stroke="#38bdf8" opacity=".3"/>
+  <g filter="url(#glow)">
+    <g>
+      <use href="#cards" x="0" y="0"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1176 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(1176 0)"><use href="#cards"/><animateTransform attributeName="transform" type="translate" from="1176 0" to="0 0" dur="18s" repeatCount="indefinite"/></g>
+  </g>
+</g>
+</svg>

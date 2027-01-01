@@ -30,16 +30,13 @@
 <p align="center"><b>♫ &nbsp; PICK A PROJECT — TAP A CARD TO JUMP TO ITS SHOWCASE &nbsp; ♫</b></p>
 
 <p align="center">
-  <a href="#smart-limit-expense-tracker"><img src="https://img.shields.io/badge/💸%20SMART%20LIMIT-2563EB?style=for-the-badge&labelColor=07152F" alt="Jump to Smart Limit Expense Tracker"></a>
-  &nbsp;
-  <a href="#student-database-management-system"><img src="https://img.shields.io/badge/🎓%20STUDENT%20DATABASE-0E7490?style=for-the-badge&labelColor=07152F" alt="Jump to Student Database Management System"></a>
-  &nbsp;
-  <a href="#studyflow"><img src="https://img.shields.io/badge/📚%20STUDYFLOW-7C3AED?style=for-the-badge&labelColor=07152F" alt="Jump to StudyFlow"></a>
-  &nbsp;
-  <a href="#virtual-ai-concert-room"><img src="https://img.shields.io/badge/🎤%20VIRTUAL%20AI%20CONCERT-DB2777?style=for-the-badge&labelColor=07152F" alt="Jump to Virtual AI Concert Room"></a>
+  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-smart-limit.svg" width="24%" alt="Animated card: Smart Limit Expense Tracker"></a>
+  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-student-database.svg" width="24%" alt="Animated card: Student Database Management System"></a>
+  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-studyflow.svg" width="24%" alt="Animated card: StudyFlow"></a>
+  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-virtual-concert.svg" width="24%" alt="Animated card: Virtual AI Concert Room"></a>
 </p>
 
-<p align="center"><sub>Choose a moving card to jump to its matching project bar. Select that bar to open the repository.</sub></p>
+<p align="center"><sub>Each animated card is clickable: select one to jump to its matching project heading. Select that heading to open the repository.</sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=700&color=93C5FD&center=true&vCenter=true&width=760&lines=Four+projects.+Four+ideas.+One+creative+journey.;Pick+a+project+and+explore+what+I%27m+building+%E2%86%93" alt="Animated projects introduction">

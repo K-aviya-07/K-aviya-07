@@ -29,6 +29,10 @@
 
 <p align="center"><b>♫ &nbsp; PICK A PROJECT — TAP A CARD TO JUMP TO ITS SHOWCASE &nbsp; ♫</b></p>
 
+<p align="center"><a href="https://kaviya-project-playlist-hq4d2sch5-kaviya21102007-1175.vercel.app"><img src="https://img.shields.io/badge/▶%20OPEN%20INTERACTIVE%20AUTO--SCROLLING%20PLAYLIST-0B4A86?style=for-the-badge&logo=vercel&logoColor=white&labelColor=07152F" alt="Open the interactive auto-scrolling project playlist"></a></p>
+
+<p align="center"><sub>Open the live playlist for the animated, automatically scrolling carousel with individual project navigation. The cards below are quick links to each project section.</sub></p>
+
 <p align="center">
   <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg" width="24%" alt="💸 Smart Limit Expense Tracker — jump to project section"></a>
   <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg" width="24%" alt="🎓 Student Database Management System — jump to project section"></a>

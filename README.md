@@ -29,15 +29,15 @@
 
 <p align="center"><b>♫ &nbsp; PICK A PROJECT — TAP A CARD TO JUMP TO ITS SHOWCASE &nbsp; ♫</b></p>
 
-<marquee behavior="scroll" direction="left" scrollamount="5">
+<p align="center">
   <a href="#smart-limit-expense-tracker"><img src="https://img.shields.io/badge/💸%20SMART%20LIMIT-2563EB?style=for-the-badge&labelColor=07152F" alt="Jump to Smart Limit Expense Tracker"></a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="#student-database-management-system"><img src="https://img.shields.io/badge/🎓%20STUDENT%20DATABASE-0E7490?style=for-the-badge&labelColor=07152F" alt="Jump to Student Database Management System"></a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="#studyflow"><img src="https://img.shields.io/badge/📚%20STUDYFLOW-7C3AED?style=for-the-badge&labelColor=07152F" alt="Jump to StudyFlow"></a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="#virtual-ai-concert-room"><img src="https://img.shields.io/badge/🎤%20VIRTUAL%20AI%20CONCERT-DB2777?style=for-the-badge&labelColor=07152F" alt="Jump to Virtual AI Concert Room"></a>
-</marquee>
+</p>
 
 <p align="center"><sub>Choose a moving card to jump to its matching project bar. Select that bar to open the repository.</sub></p>
 

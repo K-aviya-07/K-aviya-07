@@ -33,11 +33,7 @@
 
 <p align="center">A showcase of my pinned public repositories — featuring their original app icons and individual brand colours, framed in a blue music-inspired portfolio.</p>
 
-<!-- CONTRIBUTIONS_START -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=K-aviya-07&bg_color=07152f&color=bfdbfe&line=2563eb&point=60a5fa&area=true&area_color=1d4ed8&hide_border=true&custom_title=BLUE%20CONTRIBUTION%20WAVE" width="100%" alt="GitHub contribution activity graph in coordinated blue shades">
-</p>
-<!-- CONTRIBUTIONS_END -->
+
 
 <!-- PROJECTS_START -->
 

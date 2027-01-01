@@ -27,20 +27,13 @@
   <img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/project-playlist-title.svg?v=20270101-1" width="100%" alt="Animated colourful Project Playlist title banner">
 </p>
 
-<p align="center"><b>♫ &nbsp; PICK A PROJECT — TAP A CARD TO JUMP TO ITS SHOWCASE &nbsp; ♫</b></p>
-
-<p align="center"><a href="https://kaviya-project-playlist-hq4d2sch5-kaviya21102007-1175.vercel.app"><img src="https://img.shields.io/badge/▶%20OPEN%20INTERACTIVE%20AUTO--SCROLLING%20PLAYLIST-0B4A86?style=for-the-badge&logo=vercel&logoColor=white&labelColor=07152F" alt="Open the interactive auto-scrolling project playlist"></a></p>
-
-<p align="center"><sub>Open the live playlist for the animated, automatically scrolling carousel with individual project navigation. The cards below are quick links to each project section.</sub></p>
+<p align="center"><b>♫ &nbsp; PICK A PROJECT — AUTO-SCROLLING SHOWCASE &nbsp; ♫</b></p>
 
 <p align="center">
-  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg" width="24%" alt="💸 Smart Limit Expense Tracker — jump to project section"></a>
-  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg" width="24%" alt="🎓 Student Database Management System — jump to project section"></a>
-  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg" width="24%" alt="📚 StudyFlow — jump to project section"></a>
-  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg" width="24%" alt="🎤 Virtual AI Concert Room — jump to project section"></a>
+  <img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-playlist-carousel.svg?v=20270101-2" width="100%" alt="Animated auto-scrolling Project Playlist carousel showing all four projects">
 </p>
 
-<p align="center"><sub>Select any tile to jump directly to its matching project section. Select that section heading to open the repository.</sub></p>
+<p align="center"><sub>Four projects. Four ideas. One creative journey. Scroll down to each project heading to open its repository.</sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=700&color=93C5FD&center=true&vCenter=true&width=760&lines=Four+projects.+Four+ideas.+One+creative+journey.;Pick+a+project+and+explore+what+I%27m+building+%E2%86%93" alt="Animated projects introduction">

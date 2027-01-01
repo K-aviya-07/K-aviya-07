@@ -30,10 +30,7 @@
 <p align="center"><b>♫ &nbsp; PICK A PROJECT — TAP A CARD TO JUMP TO ITS SHOWCASE &nbsp; ♫</b></p>
 
 <p align="center">
-  <a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-smart-limit.svg" width="24%" alt="Animated card: Smart Limit Expense Tracker"></a>
-  <a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-student-database.svg" width="24%" alt="Animated card: Student Database Management System"></a>
-  <a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-studyflow.svg" width="24%" alt="Animated card: StudyFlow"></a>
-  <a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-card-virtual-concert.svg" width="24%" alt="Animated card: Virtual AI Concert Room"></a>
+  <img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/project-playlist-carousel.svg?v=20270101-2" width="100%" alt="Continuously auto-scrolling animated showcase of four projects in one shared horizontal track">
 </p>
 
 <p align="center"><sub>Each animated card is clickable: select one to jump to its matching project heading. Select that heading to open the repository.</sub></p>

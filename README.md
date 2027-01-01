@@ -29,17 +29,6 @@
 
 <p align="center"><b>♫ &nbsp; PROJECT PLAYLIST &nbsp; ♫</b></p>
 
-<p align="center"><a href="https://kaviya-project-playlist.vercel.app/"><b>▶ OPEN THE AUTO-SCROLLING PROJECT PLAYLIST</b></a></p>
-
-<table>
-  <tr>
-    <td align="center"><a href="#smart-limit-expense-tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/smart-limit-tile.svg?v=20270101-7" width="190" alt="Smart Limit Expense Tracker — jump to project section"></a></td>
-    <td align="center"><a href="#student-database-management-system"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/student-database-tile.svg?v=20270101-7" width="190" alt="Student Database Management System — jump to project section"></a></td>
-    <td align="center"><a href="#studyflow"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/studyflow-tile.svg?v=20270101-7" width="190" alt="StudyFlow — jump to project section"></a></td>
-    <td align="center"><a href="#virtual-ai-concert-room"><img src="https://raw.githubusercontent.com/K-aviya-07/K-aviya-07/main/profile-cards/virtual-ai-concert-tile.svg?v=20270101-7" width="190" alt="Virtual AI Concert Room — jump to project section"></a></td>
-  </tr>
-</table>
-
 <!-- PROJECTS_START -->
 
 <h2 align="center" id="smart-limit-expense-tracker"><a href="https://github.com/K-aviya-07/Smart-Limit-Expense-Tracker"><img src="https://raw.githubusercontent.com/K-aviya-07/Smart-Limit-Expense-Tracker/main/profile-cards/smart-limit-expense-tracker-heading.svg?v=20270101-2" width="100%" alt="Animated 💸 Smart Limit Expense Tracker heading"></a></h2>
